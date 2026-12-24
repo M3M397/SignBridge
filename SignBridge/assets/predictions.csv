@@ -1,0 +1,598 @@
+source,sample,word,previous,prediction,score,accepted
+mobile_data,24,Absolutely,Absolutely,Absolutely,0.9998196,True
+mobile_data,25,Absolutely,Absolutely,Absolutely,0.99985933,True
+mobile_data,26,Absolutely,Absolutely,Absolutely,0.99910295,True
+mobile_data,27,Absolutely,Absolutely,Absolutely,0.9997137,True
+mobile_data,28,Absolutely,Absolutely,Absolutely,0.9995198,True
+mobile_data,29,Absolutely,Absolutely,Absolutely,0.9941549,True
+mobile_data,30,Absolutely,Absolutely,Absolutely,0.99797446,True
+mobile_data,24,All,All,All,0.99999833,True
+mobile_data,25,All,All,All,0.9999876,True
+mobile_data,26,All,All,All,0.9999963,True
+mobile_data,27,All,All,All,0.99995005,True
+mobile_data,28,All,All,All,0.99998343,True
+mobile_data,29,All,All,All,0.99963534,True
+mobile_data,30,All,All,All,0.9999889,True
+mobile_data,32,All,All,All,0.9999994,True
+mobile_data,24,ATM,ATM,ATM,0.9999962,True
+mobile_data,25,ATM,ATM,ATM,0.99998987,True
+mobile_data,26,ATM,ATM,ATM,0.99999166,True
+mobile_data,27,ATM,ATM,ATM,0.99996257,True
+mobile_data,28,ATM,ATM,ATM,0.9999926,True
+mobile_data,29,ATM,ATM,ATM,0.9999925,True
+mobile_data,24,Bed,Bicycle,Bed,1.0,True
+mobile_data,25,Bed,Bed,Bed,0.9999937,True
+mobile_data,26,Bed,Bicycle,Bed,0.999972,True
+mobile_data,27,Bed,Bed,Bed,0.9999999,True
+mobile_data,28,Bed,Bed,Bed,1.0,True
+mobile_data,29,Bed,Bed,Bed,0.99999917,True
+mobile_data,24,Bicycle,Bicycle,Bicycle,1.0,True
+mobile_data,25,Bicycle,Bicycle,Bicycle,1.0,True
+mobile_data,26,Bicycle,Bicycle,Bicycle,1.0,True
+mobile_data,27,Bicycle,Bicycle,Bicycle,1.0,True
+mobile_data,28,Bicycle,Bicycle,Bicycle,1.0,True
+mobile_data,29,Bicycle,Bicycle,Bicycle,1.0,True
+mobile_data,24,Both,Both,Both,0.99999726,True
+mobile_data,25,Both,Both,Both,0.9999995,True
+mobile_data,26,Both,Both,Both,1.0,True
+mobile_data,27,Both,Both,Both,0.99999905,True
+mobile_data,28,Both,Both,Both,0.99999976,True
+mobile_data,29,Both,Both,Both,0.9999995,True
+mobile_data,31,Both,Both,Both,0.9999993,True
+mobile_data,24,Bring,Bring,Bring,0.9947931,True
+mobile_data,25,Bring,Bring,Bring,0.99979156,True
+mobile_data,26,Bring,Bring,Bring,0.9944173,True
+mobile_data,27,Bring,Bring,Bring,0.9992354,True
+mobile_data,28,Bring,Bring,Bring,0.9999896,True
+mobile_data,29,Bring,Bring,Bring,1.0,True
+mobile_data,30,Bring,Bring,Bring,1.0,True
+mobile_data,31,Bring,Bring,Bring,0.9999869,True
+mobile_data,32,Bring,Bring,Bring,0.99971396,True
+mobile_data,33,Bring,Bring,Bring,0.9999232,True
+mobile_data,34,Bring,Bring,Bring,0.9974419,True
+mobile_data,35,Bring,Bring,Bring,0.999881,True
+mobile_data,36,Bring,Bring,Bring,0.99977297,True
+mobile_data,37,Bring,Bring,Bring,0.99999905,True
+mobile_data,38,Bring,Bring,Bring,0.9999964,True
+mobile_data,39,Bring,Bring,Bring,0.99996805,True
+mobile_data,40,Bring,Thank you,Thank you,0.8096483,True
+mobile_data,41,Bring,Bring,Bring,0.9914239,True
+mobile_data,42,Bring,Bring,Bring,0.9875733,True
+mobile_data,43,Bring,Bring,Bring,0.99745315,True
+mobile_data,44,Bring,Bring,Bring,0.9999262,True
+mobile_data,45,Bring,Bring,Bring,0.9999988,True
+mobile_data,46,Bring,Bring,Bring,0.9999727,True
+mobile_data,47,Bring,Bring,Bring,0.99996257,True
+mobile_data,48,Bring,Bring,Bring,0.9999646,True
+mobile_data,49,Bring,Bring,Bring,0.9918697,True
+mobile_data,50,Bring,Bring,Bring,0.8801777,True
+mobile_data,51,Bring,Bring,Bring,0.99001807,True
+mobile_data,24,Don't touch,Don't touch,Don't touch,0.9999982,True
+mobile_data,25,Don't touch,Don't touch,Don't touch,0.99999595,True
+mobile_data,26,Don't touch,Don't touch,Don't touch,0.9999602,True
+mobile_data,27,Don't touch,Don't touch,Don't touch,0.99998367,True
+mobile_data,28,Don't touch,Don't touch,Don't touch,0.99999905,True
+mobile_data,29,Don't touch,Don't touch,Don't touch,0.9999918,True
+mobile_data,30,Don't touch,Excuse me,Don't touch,0.9801468,True
+mobile_data,31,Don't touch,Don't touch,Don't touch,0.9999993,True
+mobile_data,24,Door,Door,Door,0.9999999,True
+mobile_data,25,Door,Door,Door,1.0,True
+mobile_data,26,Door,Door,Door,1.0,True
+mobile_data,27,Door,Door,Door,1.0,True
+mobile_data,28,Door,Door,Door,0.99999964,True
+mobile_data,29,Door,Door,Door,1.0,True
+mobile_data,30,Door,Door,Door,1.0,True
+mobile_data,31,Door,Door,Door,1.0,True
+mobile_data,32,Door,Door,Door,1.0,True
+mobile_data,33,Door,Door,Door,1.0,True
+mobile_data,24,Excuse me,Excuse me,Excuse me,1.0,True
+mobile_data,25,Excuse me,Excuse me,Excuse me,1.0,True
+mobile_data,26,Excuse me,Excuse me,Excuse me,1.0,True
+mobile_data,27,Excuse me,Excuse me,Excuse me,1.0,True
+mobile_data,28,Excuse me,Excuse me,Excuse me,1.0,True
+mobile_data,29,Excuse me,Excuse me,Excuse me,1.0,True
+mobile_data,30,Excuse me,Excuse me,Excuse me,1.0,True
+mobile_data,31,Excuse me,Excuse me,Excuse me,1.0,True
+mobile_data,32,Excuse me,Excuse me,Excuse me,1.0,True
+mobile_data,33,Excuse me,Excuse me,Excuse me,0.9999995,True
+mobile_data,34,Excuse me,Excuse me,Excuse me,1.0,True
+mobile_data,35,Excuse me,Excuse me,Excuse me,1.0,True
+mobile_data,36,Excuse me,Excuse me,Excuse me,1.0,True
+mobile_data,37,Excuse me,Excuse me,Excuse me,1.0,True
+mobile_data,38,Excuse me,Excuse me,Excuse me,1.0,True
+mobile_data,39,Excuse me,Excuse me,Excuse me,1.0,True
+mobile_data,40,Excuse me,Excuse me,Excuse me,1.0,True
+mobile_data,41,Excuse me,Excuse me,Excuse me,1.0,True
+mobile_data,42,Excuse me,Excuse me,Excuse me,1.0,True
+mobile_data,43,Excuse me,Excuse me,Excuse me,1.0,True
+mobile_data,44,Excuse me,Excuse me,Excuse me,1.0,True
+mobile_data,45,Excuse me,Excuse me,Excuse me,1.0,True
+mobile_data,46,Excuse me,Excuse me,Excuse me,1.0,True
+mobile_data,47,Excuse me,Excuse me,Excuse me,1.0,True
+mobile_data,48,Excuse me,Excuse me,Excuse me,1.0,True
+mobile_data,49,Excuse me,Excuse me,Excuse me,1.0,True
+mobile_data,24,Garden,Garden,Garden,0.99629253,True
+mobile_data,25,Garden,Garden,Garden,0.9993793,True
+mobile_data,26,Garden,Garden,Garden,0.9916713,True
+mobile_data,27,Garden,Garden,Garden,0.99676704,True
+mobile_data,28,Garden,Garden,Garden,0.9977392,True
+mobile_data,29,Garden,Thank you,Garden,0.99766517,True
+mobile_data,30,Garden,Garden,Garden,0.9993476,True
+mobile_data,24,Goodbye,Goodbye,Goodbye,0.9998784,True
+mobile_data,25,Goodbye,Goodbye,Goodbye,0.9998765,True
+mobile_data,26,Goodbye,Goodbye,Goodbye,0.99988747,True
+mobile_data,27,Goodbye,Goodbye,Goodbye,0.9997899,True
+mobile_data,28,Goodbye,Goodbye,Goodbye,0.99955684,True
+mobile_data,29,Goodbye,Goodbye,Goodbye,0.9997038,True
+mobile_data,30,Goodbye,Goodbye,Goodbye,0.9996939,True
+mobile_data,31,Goodbye,Goodbye,Goodbye,0.9994247,True
+mobile_data,32,Goodbye,Goodbye,Goodbye,0.9998597,True
+mobile_data,33,Goodbye,Goodbye,Goodbye,0.9998086,True
+mobile_data,34,Goodbye,Goodbye,Goodbye,0.99967813,True
+mobile_data,35,Goodbye,Goodbye,Goodbye,0.9999019,True
+mobile_data,36,Goodbye,Hello,Goodbye,0.9997929,True
+mobile_data,37,Goodbye,Goodbye,Goodbye,0.9993019,True
+mobile_data,38,Goodbye,Goodbye,Goodbye,0.99967074,True
+mobile_data,39,Goodbye,Goodbye,Goodbye,0.9993012,True
+mobile_data,40,Goodbye,Goodbye,Goodbye,0.99985325,True
+mobile_data,41,Goodbye,Goodbye,Goodbye,0.9998536,True
+mobile_data,42,Goodbye,Hello,Goodbye,0.9975896,True
+mobile_data,43,Goodbye,Goodbye,Goodbye,0.99949384,True
+mobile_data,44,Goodbye,Hello,Goodbye,0.99975306,True
+mobile_data,45,Goodbye,Goodbye,Goodbye,0.9997609,True
+mobile_data,46,Goodbye,Goodbye,Goodbye,0.9993192,True
+mobile_data,47,Goodbye,Hello,Goodbye,0.9993326,True
+mobile_data,48,Goodbye,Goodbye,Goodbye,0.9997975,True
+mobile_data,49,Goodbye,Hello,Goodbye,0.9994259,True
+mobile_data,50,Goodbye,Hello,Goodbye,0.9995913,True
+mobile_data,24,Good morning,Good morning,Good morning,0.9968612,True
+mobile_data,26,Good morning,Good morning,Good morning,0.99976045,True
+mobile_data,27,Good morning,Good morning,Good morning,0.99999285,True
+mobile_data,28,Good morning,Good morning,Good morning,0.99047124,True
+mobile_data,29,Good morning,Have a good day,Good morning,0.9051667,True
+mobile_data,30,Good morning,Good morning,Good morning,0.999987,True
+mobile_data,24,Have a good day,Have a good day,Have a good day,0.99941075,True
+mobile_data,25,Have a good day,Have a good day,Have a good day,0.9994425,True
+mobile_data,26,Have a good day,Have a good day,Have a good day,0.9998932,True
+mobile_data,27,Have a good day,Have a good day,Have a good day,0.99990726,True
+mobile_data,28,Have a good day,Have a good day,Have a good day,0.99991965,True
+mobile_data,29,Have a good day,Have a good day,Have a good day,0.99930716,True
+mobile_data,30,Have a good day,Have a good day,Have a good day,0.9793535,True
+mobile_data,31,Have a good day,Have a good day,Have a good day,0.99805754,True
+mobile_data,24,Hello,Hello,Hello,0.9930415,True
+mobile_data,25,Hello,Hello,Hello,0.99375945,True
+mobile_data,26,Hello,Hello,Hello,0.9788689,True
+mobile_data,27,Hello,Hello,Hello,0.98825,True
+mobile_data,28,Hello,Hello,Hello,0.9924172,True
+mobile_data,29,Hello,Hello,Hello,0.9590138,True
+mobile_data,30,Hello,Hello,Hello,0.9540669,True
+mobile_data,32,Hello,Hello,Hello,0.9937277,True
+mobile_data,33,Hello,Hello,Hello,0.99720037,True
+mobile_data,34,Hello,Hello,Hello,0.9959848,True
+mobile_data,35,Hello,Hello,Hello,0.9937795,True
+mobile_data,36,Hello,Hello,Hello,0.9896986,True
+mobile_data,37,Hello,Hello,Hello,0.98757905,True
+mobile_data,38,Hello,Hello,Hello,0.99258465,True
+mobile_data,39,Hello,Hello,Hello,0.9814439,True
+mobile_data,40,Hello,Hello,Hello,0.9971578,True
+mobile_data,41,Hello,Hello,Hello,0.9976628,True
+mobile_data,42,Hello,Hello,Hello,0.99402714,True
+mobile_data,43,Hello,Hello,Hello,0.991952,True
+mobile_data,44,Hello,Hello,Hello,0.9972372,True
+mobile_data,45,Hello,Hello,Hello,0.99727696,True
+mobile_data,46,Hello,Hello,Hello,0.99077773,True
+mobile_data,48,Hello,Hello,Hello,0.99377596,True
+mobile_data,49,Hello,Hello,Hello,0.9980357,True
+mobile_data,50,Hello,Hello,Hello,0.9938251,True
+mobile_data,24,I have a complaint,I have a complaint,I have a complaint,0.99999356,True
+mobile_data,25,I have a complaint,I have a complaint,I have a complaint,0.99943894,True
+mobile_data,26,I have a complaint,I have a complaint,I have a complaint,0.99996996,True
+mobile_data,27,I have a complaint,I have a complaint,I have a complaint,0.9999691,True
+mobile_data,28,I have a complaint,I have a complaint,I have a complaint,0.999998,True
+mobile_data,29,I have a complaint,I have a complaint,I have a complaint,0.99999166,True
+mobile_data,30,I have a complaint,I have a complaint,I have a complaint,0.9999746,True
+mobile_data,31,I have a complaint,I have a complaint,I have a complaint,0.99999654,True
+mobile_data,32,I have a complaint,I have a complaint,I have a complaint,0.9999995,True
+mobile_data,24,Mine,Mine,Mine,0.999998,True
+mobile_data,25,Mine,Mine,Mine,0.99999833,True
+mobile_data,26,Mine,Mine,Mine,0.9999976,True
+mobile_data,27,Mine,Mine,Mine,0.9999994,True
+mobile_data,28,Mine,Mine,Mine,0.99999964,True
+mobile_data,29,Mine,Mine,Mine,0.9999999,True
+mobile_data,30,Mine,Mine,Mine,0.9999999,True
+mobile_data,24,Mobile phone,Shampoo,Mobile phone,0.9999887,True
+mobile_data,25,Mobile phone,Shampoo,Mobile phone,0.9988875,True
+mobile_data,26,Mobile phone,Shampoo,Mobile phone,0.99999464,True
+mobile_data,27,Mobile phone,Shampoo,Mobile phone,0.99999964,True
+mobile_data,28,Mobile phone,Shampoo,Mobile phone,0.99999976,True
+mobile_data,29,Mobile phone,Shampoo,Mobile phone,0.999995,True
+mobile_data,30,Mobile phone,Shampoo,Mobile phone,0.9999865,True
+mobile_data,31,Mobile phone,Shampoo,Mobile phone,0.9999974,True
+mobile_data,24,Shampoo,Shampoo,Shampoo,1.0,True
+mobile_data,25,Shampoo,Shampoo,Shampoo,0.99999833,True
+mobile_data,26,Shampoo,Shampoo,Shampoo,1.0,True
+mobile_data,27,Shampoo,Shampoo,Shampoo,1.0,True
+mobile_data,28,Shampoo,Shampoo,Shampoo,1.0,True
+mobile_data,29,Shampoo,Shampoo,Shampoo,1.0,True
+mobile_data,30,Shampoo,Shampoo,Shampoo,1.0,True
+mobile_data,31,Shampoo,Shampoo,Shampoo,1.0,True
+mobile_data,24,Shower,Toothbrush,Shower,1.0,True
+mobile_data,25,Shower,Absolutely,Shower,1.0,True
+mobile_data,26,Shower,Absolutely,Shower,1.0,True
+mobile_data,27,Shower,Absolutely,Shower,1.0,True
+mobile_data,28,Shower,Absolutely,Shower,1.0,True
+mobile_data,29,Shower,Toothbrush,Shower,1.0,True
+mobile_data,30,Shower,Toothbrush,Shower,1.0,True
+mobile_data,24,Thank you,Thank you,Thank you,0.99984705,True
+mobile_data,25,Thank you,Thank you,Thank you,0.9998884,True
+mobile_data,26,Thank you,Bring,Garden,0.77057225,False
+mobile_data,27,Thank you,Thank you,Thank you,0.9987827,True
+mobile_data,28,Thank you,Thank you,Thank you,0.9998379,True
+mobile_data,29,Thank you,Thank you,Thank you,0.9986671,True
+mobile_data,30,Thank you,Thank you,Thank you,0.9997009,True
+mobile_data,31,Thank you,Thank you,Thank you,0.9997204,True
+mobile_data,32,Thank you,Thank you,Thank you,0.9997353,True
+mobile_data,33,Thank you,Thank you,Thank you,0.9989624,True
+mobile_data,34,Thank you,Bring,Thank you,0.6856401,False
+mobile_data,35,Thank you,Thank you,Thank you,0.99739635,True
+mobile_data,36,Thank you,Thank you,Thank you,0.85148424,True
+mobile_data,37,Thank you,Thank you,Thank you,0.8974549,True
+mobile_data,38,Thank you,Thank you,Thank you,0.9134523,True
+mobile_data,39,Thank you,Thank you,Thank you,0.9867561,True
+mobile_data,40,Thank you,Thank you,Thank you,0.9916831,True
+mobile_data,41,Thank you,Thank you,Thank you,0.9993175,True
+mobile_data,42,Thank you,Thank you,Thank you,0.9998692,True
+mobile_data,43,Thank you,Thank you,Thank you,0.9993549,True
+mobile_data,44,Thank you,Thank you,Thank you,0.99524504,True
+mobile_data,45,Thank you,Thank you,Thank you,0.97915435,True
+mobile_data,46,Thank you,Thank you,Thank you,0.99871516,True
+mobile_data,47,Thank you,Thank you,Thank you,0.87019956,True
+mobile_data,48,Thank you,Good morning,Thank you,0.92068654,True
+mobile_data,49,Thank you,Thank you,Thank you,0.9994437,True
+mobile_data,24,Tissue paper,Tissue paper,Tissue paper,0.99999917,True
+mobile_data,25,Tissue paper,Tissue paper,Tissue paper,0.99999845,True
+mobile_data,26,Tissue paper,Tissue paper,Tissue paper,0.99999917,True
+mobile_data,27,Tissue paper,Tissue paper,Tissue paper,0.9999995,True
+mobile_data,28,Tissue paper,Tissue paper,Tissue paper,0.99999714,True
+mobile_data,29,Tissue paper,Tissue paper,Tissue paper,0.99999785,True
+mobile_data,24,Toothbrush,Toothpaste,Toothbrush,0.99979347,True
+mobile_data,25,Toothbrush,Toothpaste,Toothbrush,0.98688924,True
+mobile_data,26,Toothbrush,Toothpaste,Toothbrush,0.9977162,True
+mobile_data,27,Toothbrush,Toothpaste,Toothbrush,0.999445,True
+mobile_data,28,Toothbrush,Toothpaste,Toothbrush,0.99707425,True
+mobile_data,29,Toothbrush,Toothpaste,Toothbrush,0.99550533,True
+mobile_data,30,Toothbrush,Toothpaste,Toothbrush,0.9985232,True
+mobile_data,24,Toothpaste,Toothbrush,Toothpaste,0.7669335,False
+mobile_data,25,Toothpaste,Toothbrush,Toothpaste,0.8386703,True
+mobile_data,26,Toothpaste,Toothbrush,Toothpaste,0.83557117,True
+mobile_data,27,Toothpaste,Toothbrush,Toothpaste,0.8013409,True
+mobile_data,28,Toothpaste,Toothbrush,Toothpaste,0.6148626,False
+mobile_data,29,Toothpaste,Toothbrush,Toothpaste,0.8029837,True
+mobile_data,30,Toothpaste,Toothbrush,Toothpaste,0.88413197,True
+mobile_data,31,Toothpaste,Toothbrush,Toothpaste,0.916515,True
+mobile_data,24,Umbrella,Umbrella,Umbrella,0.99999917,True
+mobile_data,25,Umbrella,Umbrella,Umbrella,0.9999995,True
+mobile_data,26,Umbrella,Umbrella,Umbrella,0.9999999,True
+mobile_data,27,Umbrella,Umbrella,Umbrella,0.9999994,True
+mobile_data,28,Umbrella,Umbrella,Umbrella,0.9999939,True
+mobile_data,29,Umbrella,Umbrella,Umbrella,0.9999993,True
+mobile_data,24,Water,Water,Water,0.99999833,True
+mobile_data,25,Water,Water,Water,0.9999981,True
+mobile_data,26,Water,Water,Water,0.9999994,True
+mobile_data,27,Water,Water,Water,0.99999774,True
+mobile_data,28,Water,Water,Water,0.99999917,True
+mobile_data,29,Water,Water,Water,0.99999607,True
+mobile_data,30,Water,Water,Water,0.9999981,True
+mobile_data,31,Water,Water,Water,1.0,True
+mobile_data,32,Water,Water,Water,0.9999999,True
+mobile_data,33,Water,Water,Water,0.99999547,True
+mobile_data,34,Water,Water,Water,0.9999993,True
+mobile_data,35,Water,Water,Water,0.99999964,True
+mobile_data,36,Water,Water,Water,0.9999875,True
+mobile_data,37,Water,Water,Water,1.0,True
+mobile_data,38,Water,Water,Water,0.9999993,True
+mobile_data,39,Water,Water,Water,0.9999846,True
+mobile_data,40,Water,Water,Water,0.99974126,True
+mobile_data,41,Water,Water,Water,0.9999713,True
+mobile_data,42,Water,Water,Water,0.9999814,True
+mobile_data,43,Water,Water,Water,0.9999609,True
+mobile_data,44,Water,Water,Water,0.9999864,True
+mobile_data,45,Water,Water,Water,0.999998,True
+mobile_data,46,Water,Water,Water,0.99998975,True
+mobile_data,47,Water,Water,Water,0.9999896,True
+mobile_data,48,Water,Water,Water,1.0,True
+mobile_data,49,Water,Water,Water,1.0,True
+mobile_data,24,We,We,We,0.97819775,True
+mobile_data,25,We,We,We,0.99551046,True
+mobile_data,26,We,We,We,0.9953028,True
+mobile_data,27,We,We,We,0.9920276,True
+mobile_data,28,We,We,We,0.99105704,True
+mobile_data,29,We,We,We,0.9903674,True
+mobile_data,30,We,We,We,0.99414873,True
+mobile_data,31,We,We,We,0.9983588,True
+mobile_data,24,Well done,Well done,Well done,1.0,True
+mobile_data,25,Well done,Well done,Well done,1.0,True
+mobile_data,26,Well done,Well done,Well done,1.0,True
+mobile_data,27,Well done,Well done,Well done,1.0,True
+mobile_data,28,Well done,Well done,Well done,1.0,True
+mobile_data,29,Well done,Well done,Well done,1.0,True
+mobile_data,30,Well done,Well done,Well done,1.0,True
+mobile_data,31,Well done,Well done,Well done,1.0,True
+webcam_data,10,Absolutely,Absolutely,Absolutely,0.99802786,True
+webcam_data,11,Absolutely,Absolutely,Absolutely,0.98462385,True
+webcam_data,12,Absolutely,Absolutely,Absolutely,0.99808276,True
+webcam_data,13,Absolutely,Absolutely,Absolutely,0.9903572,True
+webcam_data,14,Absolutely,Absolutely,Absolutely,0.99004924,True
+webcam_data,15,Absolutely,Absolutely,Absolutely,0.98378503,True
+webcam_data,16,Absolutely,Absolutely,Absolutely,0.852538,True
+webcam_data,17,Absolutely,Absolutely,Absolutely,0.99311346,True
+webcam_data,18,Absolutely,Absolutely,Absolutely,0.9690994,True
+webcam_data,19,Absolutely,Absolutely,Absolutely,0.99859995,True
+webcam_data,10,All,All,All,0.99992716,True
+webcam_data,11,All,Umbrella,All,0.9999051,True
+webcam_data,12,All,All,All,0.9999887,True
+webcam_data,13,All,Umbrella,All,0.9996886,True
+webcam_data,15,All,Umbrella,All,0.9944583,True
+webcam_data,16,All,All,All,0.99966323,True
+webcam_data,17,All,All,All,0.9999331,True
+webcam_data,18,All,Umbrella,All,0.9994424,True
+webcam_data,19,All,All,All,0.99997103,True
+webcam_data,10,ATM,ATM,ATM,0.99969363,True
+webcam_data,11,ATM,ATM,ATM,0.999984,True
+webcam_data,12,ATM,ATM,ATM,0.99997914,True
+webcam_data,13,ATM,ATM,ATM,0.9999945,True
+webcam_data,14,ATM,Bring,ATM,0.9983625,True
+webcam_data,15,ATM,ATM,ATM,0.9997249,True
+webcam_data,16,ATM,ATM,ATM,0.9997607,True
+webcam_data,17,ATM,ATM,ATM,0.99966097,True
+webcam_data,18,ATM,ATM,ATM,0.9999242,True
+webcam_data,19,ATM,ATM,ATM,0.9999585,True
+webcam_data,10,Bed,Bed,Bed,1.0,True
+webcam_data,11,Bed,Bed,Bed,0.99999166,True
+webcam_data,12,Bed,Bed,Bed,1.0,True
+webcam_data,13,Bed,Bed,Bed,1.0,True
+webcam_data,14,Bed,Bed,Bed,1.0,True
+webcam_data,15,Bed,Bed,Bed,0.99999905,True
+webcam_data,16,Bed,Bed,Bed,1.0,True
+webcam_data,17,Bed,Bed,Bed,1.0,True
+webcam_data,18,Bed,Bed,Bed,1.0,True
+webcam_data,19,Bed,Bed,Bed,0.99999297,True
+webcam_data,10,Bicycle,Bicycle,Bicycle,1.0,True
+webcam_data,11,Bicycle,Bicycle,Bicycle,1.0,True
+webcam_data,12,Bicycle,Bicycle,Bicycle,1.0,True
+webcam_data,13,Bicycle,Bicycle,Bicycle,1.0,True
+webcam_data,14,Bicycle,Bicycle,Bicycle,1.0,True
+webcam_data,15,Bicycle,Bicycle,Bicycle,1.0,True
+webcam_data,16,Bicycle,Bicycle,Bicycle,0.999998,True
+webcam_data,17,Bicycle,Bicycle,Bicycle,1.0,True
+webcam_data,18,Bicycle,Bicycle,Bicycle,1.0,True
+webcam_data,19,Bicycle,Bicycle,Bicycle,0.99999905,True
+webcam_data,10,Both,Both,Both,0.9999995,True
+webcam_data,11,Both,Both,Both,0.9999951,True
+webcam_data,12,Both,Both,Both,0.9999987,True
+webcam_data,13,Both,Both,Both,0.9999995,True
+webcam_data,14,Both,Both,Both,0.9999995,True
+webcam_data,15,Both,Both,Both,0.9999769,True
+webcam_data,16,Both,Both,Both,0.99997616,True
+webcam_data,17,Both,Both,Both,0.9999945,True
+webcam_data,18,Both,Both,Both,0.9999933,True
+webcam_data,19,Both,Both,Both,0.99999845,True
+webcam_data,10,Bring,Bring,Bring,0.9998826,True
+webcam_data,11,Bring,Bring,Bring,0.9999932,True
+webcam_data,12,Bring,Bring,Bring,0.99987984,True
+webcam_data,13,Bring,Bring,Bring,0.96305513,True
+webcam_data,14,Bring,Bring,Bring,0.99997854,True
+webcam_data,15,Bring,Bring,Bring,0.9998908,True
+webcam_data,16,Bring,Bring,Bring,0.9883038,True
+webcam_data,17,Bring,Bring,Bring,0.9999074,True
+webcam_data,18,Bring,Bring,Bring,0.9990834,True
+webcam_data,19,Bring,Bring,Bring,0.94212633,True
+webcam_data,10,Don't touch,Don't touch,Don't touch,0.9999944,True
+webcam_data,11,Don't touch,Don't touch,Don't touch,0.9999999,True
+webcam_data,12,Don't touch,Don't touch,Don't touch,1.0,True
+webcam_data,13,Don't touch,Don't touch,Don't touch,0.9999999,True
+webcam_data,14,Don't touch,Don't touch,Don't touch,1.0,True
+webcam_data,15,Don't touch,Don't touch,Don't touch,0.9999999,True
+webcam_data,16,Don't touch,Don't touch,Don't touch,1.0,True
+webcam_data,17,Don't touch,Don't touch,Don't touch,0.9999999,True
+webcam_data,18,Don't touch,Don't touch,Don't touch,1.0,True
+webcam_data,19,Don't touch,Don't touch,Don't touch,1.0,True
+webcam_data,10,Door,Door,Door,0.9985464,True
+webcam_data,11,Door,Door,Door,0.9998179,True
+webcam_data,12,Door,Door,Door,0.999049,True
+webcam_data,13,Door,Door,Door,0.9997141,True
+webcam_data,14,Door,Door,Door,0.99999964,True
+webcam_data,15,Door,Door,Door,0.9999962,True
+webcam_data,16,Door,Door,Door,0.9999945,True
+webcam_data,17,Door,Door,Door,0.99999785,True
+webcam_data,18,Door,Door,Door,0.99999833,True
+webcam_data,19,Door,Door,Door,0.9999832,True
+webcam_data,10,Excuse me,Don't touch,Excuse me,1.0,True
+webcam_data,11,Excuse me,Don't touch,Excuse me,1.0,True
+webcam_data,12,Excuse me,Excuse me,Excuse me,0.9999999,True
+webcam_data,13,Excuse me,Excuse me,Excuse me,1.0,True
+webcam_data,14,Excuse me,Excuse me,Excuse me,1.0,True
+webcam_data,15,Excuse me,Excuse me,Excuse me,1.0,True
+webcam_data,16,Excuse me,Excuse me,Excuse me,1.0,True
+webcam_data,17,Excuse me,Excuse me,Excuse me,1.0,True
+webcam_data,18,Excuse me,Excuse me,Excuse me,1.0,True
+webcam_data,19,Excuse me,Excuse me,Excuse me,1.0,True
+webcam_data,10,Garden,Thank you,Garden,0.916977,True
+webcam_data,11,Garden,Bring,Garden,0.96774065,True
+webcam_data,12,Garden,Bring,Garden,0.7900768,False
+webcam_data,13,Garden,Thank you,Garden,0.95848864,True
+webcam_data,14,Garden,Thank you,Garden,0.92391664,True
+webcam_data,15,Garden,Thank you,Garden,0.8929291,True
+webcam_data,16,Garden,Thank you,Garden,0.5675835,False
+webcam_data,17,Garden,Thank you,Thank you,0.73881024,False
+webcam_data,18,Garden,Thank you,Garden,0.9812944,True
+webcam_data,19,Garden,Thank you,Garden,0.7750593,False
+webcam_data,10,Goodbye,Goodbye,Goodbye,0.9993506,True
+webcam_data,11,Goodbye,Goodbye,Goodbye,0.99901295,True
+webcam_data,12,Goodbye,Goodbye,Goodbye,0.99615234,True
+webcam_data,13,Goodbye,Goodbye,Goodbye,0.9965953,True
+webcam_data,14,Goodbye,Goodbye,Goodbye,0.99896955,True
+webcam_data,15,Goodbye,Goodbye,Goodbye,0.9985764,True
+webcam_data,16,Goodbye,Goodbye,Goodbye,0.9987037,True
+webcam_data,17,Goodbye,Goodbye,Goodbye,0.99757,True
+webcam_data,18,Goodbye,Goodbye,Goodbye,0.9964302,True
+webcam_data,19,Goodbye,Goodbye,Goodbye,0.9985435,True
+webcam_data,10,Good morning,Good morning,Good morning,0.9997081,True
+webcam_data,11,Good morning,Good morning,Good morning,0.99993575,True
+webcam_data,12,Good morning,Good morning,Good morning,0.9999676,True
+webcam_data,13,Good morning,Good morning,Good morning,0.99966717,True
+webcam_data,14,Good morning,Good morning,Good morning,0.99999297,True
+webcam_data,15,Good morning,Good morning,Good morning,0.999995,True
+webcam_data,16,Good morning,Good morning,Good morning,0.999956,True
+webcam_data,17,Good morning,Good morning,Good morning,0.99998593,True
+webcam_data,18,Good morning,Good morning,Good morning,0.99995387,True
+webcam_data,19,Good morning,Good morning,Good morning,0.9999889,True
+webcam_data,10,Have a good day,Have a good day,Have a good day,0.99996805,True
+webcam_data,11,Have a good day,Have a good day,Have a good day,0.9998634,True
+webcam_data,12,Have a good day,Have a good day,Have a good day,0.99967444,True
+webcam_data,13,Have a good day,Have a good day,Have a good day,0.9999291,True
+webcam_data,14,Have a good day,Have a good day,Have a good day,0.99994123,True
+webcam_data,15,Have a good day,Have a good day,Have a good day,0.96714514,True
+webcam_data,16,Have a good day,Have a good day,Have a good day,0.99884796,True
+webcam_data,17,Have a good day,Have a good day,Have a good day,0.99929476,True
+webcam_data,18,Have a good day,Have a good day,Have a good day,0.99958736,True
+webcam_data,19,Have a good day,Have a good day,Have a good day,0.9986589,True
+webcam_data,10,Hello,Hello,Hello,0.9952167,True
+webcam_data,11,Hello,Hello,Hello,0.9966248,True
+webcam_data,12,Hello,Hello,Hello,0.9974547,True
+webcam_data,13,Hello,Hello,Hello,0.99557376,True
+webcam_data,14,Hello,Hello,Hello,0.9978927,True
+webcam_data,15,Hello,Hello,Hello,0.9970945,True
+webcam_data,16,Hello,Hello,Hello,0.9986572,True
+webcam_data,17,Hello,Hello,Hello,0.9977755,True
+webcam_data,18,Hello,Hello,Hello,0.99805754,True
+webcam_data,19,Hello,Hello,Hello,0.9987337,True
+webcam_data,10,I have a complaint,I have a complaint,I have a complaint,0.99996555,True
+webcam_data,11,I have a complaint,I have a complaint,I have a complaint,0.99997663,True
+webcam_data,12,I have a complaint,I have a complaint,I have a complaint,0.99997413,True
+webcam_data,13,I have a complaint,I have a complaint,I have a complaint,0.9999844,True
+webcam_data,14,I have a complaint,I have a complaint,I have a complaint,0.9999505,True
+webcam_data,15,I have a complaint,I have a complaint,I have a complaint,0.99999106,True
+webcam_data,16,I have a complaint,I have a complaint,I have a complaint,0.999969,True
+webcam_data,17,I have a complaint,I have a complaint,I have a complaint,0.9999858,True
+webcam_data,18,I have a complaint,I have a complaint,I have a complaint,0.99999297,True
+webcam_data,19,I have a complaint,I have a complaint,I have a complaint,0.99998116,True
+webcam_data,10,Mine,Mine,Mine,0.9999988,True
+webcam_data,11,Mine,Mine,Mine,0.99999666,True
+webcam_data,12,Mine,Mine,Mine,0.99998593,True
+webcam_data,13,Mine,Mine,Mine,0.99995995,True
+webcam_data,14,Mine,Mine,Mine,0.99992347,True
+webcam_data,15,Mine,Mine,Mine,0.9999902,True
+webcam_data,16,Mine,Mine,Mine,0.9999832,True
+webcam_data,17,Mine,Mine,Mine,0.9999951,True
+webcam_data,18,Mine,Mine,Mine,0.9999981,True
+webcam_data,19,Mine,Mine,Mine,0.99999774,True
+webcam_data,10,Mobile phone,Shampoo,Mobile phone,0.99997425,True
+webcam_data,11,Mobile phone,Shampoo,Mobile phone,0.9999461,True
+webcam_data,12,Mobile phone,Shampoo,Mobile phone,0.99991083,True
+webcam_data,13,Mobile phone,Shampoo,Mobile phone,0.9999167,True
+webcam_data,14,Mobile phone,Shampoo,Mobile phone,0.99983466,True
+webcam_data,15,Mobile phone,Shampoo,Mobile phone,0.99999344,True
+webcam_data,16,Mobile phone,Shampoo,Mobile phone,0.99998724,True
+webcam_data,17,Mobile phone,Shampoo,Mobile phone,0.9999995,True
+webcam_data,18,Mobile phone,Shampoo,Mobile phone,0.99987316,True
+webcam_data,19,Mobile phone,Shampoo,Mobile phone,0.99999666,True
+webcam_data,10,Shampoo,Shampoo,Shampoo,1.0,True
+webcam_data,11,Shampoo,Shampoo,Shampoo,0.9999999,True
+webcam_data,12,Shampoo,Shampoo,Shampoo,1.0,True
+webcam_data,13,Shampoo,Shampoo,Shampoo,0.9999206,True
+webcam_data,14,Shampoo,Shampoo,Shampoo,1.0,True
+webcam_data,15,Shampoo,Shampoo,Shampoo,0.99998057,True
+webcam_data,16,Shampoo,Shampoo,Shampoo,0.9999995,True
+webcam_data,17,Shampoo,Shampoo,Shampoo,0.9999895,True
+webcam_data,18,Shampoo,Shampoo,Shampoo,1.0,True
+webcam_data,19,Shampoo,Shampoo,Shampoo,0.99998856,True
+webcam_data,10,Shower,Absolutely,Shower,0.99980634,True
+webcam_data,11,Shower,Shower,Shower,0.9999999,True
+webcam_data,12,Shower,Shower,Shower,1.0,True
+webcam_data,13,Shower,Shower,Shower,0.9999999,True
+webcam_data,14,Shower,Absolutely,Shower,0.9999999,True
+webcam_data,15,Shower,Absolutely,Shower,0.99999976,True
+webcam_data,16,Shower,Absolutely,Shower,0.9999995,True
+webcam_data,17,Shower,Absolutely,Shower,0.9999969,True
+webcam_data,18,Shower,Absolutely,Shower,0.99999845,True
+webcam_data,19,Shower,Absolutely,Shower,0.9999813,True
+webcam_data,10,Thank you,Thank you,Thank you,0.99975926,True
+webcam_data,11,Thank you,Thank you,Thank you,0.99838245,True
+webcam_data,12,Thank you,Thank you,Thank you,0.9995757,True
+webcam_data,13,Thank you,Thank you,Thank you,0.9992543,True
+webcam_data,14,Thank you,Thank you,Thank you,0.99786156,True
+webcam_data,15,Thank you,Thank you,Thank you,0.998713,True
+webcam_data,16,Thank you,Thank you,Thank you,0.99996233,True
+webcam_data,17,Thank you,Thank you,Thank you,0.99925536,True
+webcam_data,18,Thank you,Thank you,Thank you,0.9998989,True
+webcam_data,19,Thank you,Thank you,Thank you,0.9997079,True
+webcam_data,11,Tissue paper,Tissue paper,Tissue paper,0.99999976,True
+webcam_data,12,Tissue paper,Tissue paper,Tissue paper,0.9999995,True
+webcam_data,13,Tissue paper,Tissue paper,Tissue paper,0.99999475,True
+webcam_data,14,Tissue paper,Tissue paper,Tissue paper,0.999998,True
+webcam_data,15,Tissue paper,Tissue paper,Tissue paper,0.99999595,True
+webcam_data,16,Tissue paper,Tissue paper,Tissue paper,0.9999901,True
+webcam_data,17,Tissue paper,Tissue paper,Tissue paper,0.9999931,True
+webcam_data,18,Tissue paper,Tissue paper,Tissue paper,0.9999949,True
+webcam_data,19,Tissue paper,Tissue paper,Tissue paper,0.9999976,True
+webcam_data,10,Toothbrush,Toothbrush,Toothbrush,0.69198877,False
+webcam_data,11,Toothbrush,Toothbrush,Toothbrush,0.52822477,False
+webcam_data,12,Toothbrush,Toothbrush,Toothbrush,0.83447707,True
+webcam_data,13,Toothbrush,Toothbrush,Toothbrush,0.6507443,False
+webcam_data,14,Toothbrush,Toothbrush,Toothbrush,0.77707565,False
+webcam_data,15,Toothbrush,Toothbrush,Toothbrush,0.8743134,True
+webcam_data,16,Toothbrush,Toothbrush,Toothpaste,0.6131728,False
+webcam_data,17,Toothbrush,Toothbrush,Toothpaste,0.69630885,False
+webcam_data,18,Toothbrush,Toothbrush,Toothpaste,0.55049044,False
+webcam_data,19,Toothbrush,Toothbrush,Toothpaste,0.6750865,False
+webcam_data,10,Toothpaste,Bicycle,Toothpaste,0.9374349,True
+webcam_data,11,Toothpaste,Toothpaste,Toothpaste,0.8450413,True
+webcam_data,12,Toothpaste,Bicycle,Toothpaste,0.9646134,True
+webcam_data,13,Toothpaste,Bicycle,Toothpaste,0.93789524,True
+webcam_data,14,Toothpaste,Bicycle,Toothpaste,0.9516019,True
+webcam_data,15,Toothpaste,Bicycle,Toothpaste,0.96295696,True
+webcam_data,16,Toothpaste,Bicycle,Toothpaste,0.8974527,True
+webcam_data,17,Toothpaste,Bicycle,Toothpaste,0.9565843,True
+webcam_data,18,Toothpaste,Bicycle,Toothpaste,0.9780105,True
+webcam_data,19,Toothpaste,Bicycle,Toothpaste,0.8551652,True
+webcam_data,10,Umbrella,Umbrella,Umbrella,0.99823594,True
+webcam_data,11,Umbrella,Umbrella,Umbrella,0.99938834,True
+webcam_data,12,Umbrella,Umbrella,Umbrella,0.96053505,True
+webcam_data,13,Umbrella,Umbrella,Umbrella,0.9964204,True
+webcam_data,14,Umbrella,All,Umbrella,0.99169767,True
+webcam_data,15,Umbrella,Umbrella,Umbrella,0.99846834,True
+webcam_data,16,Umbrella,Umbrella,Umbrella,0.99920744,True
+webcam_data,17,Umbrella,Umbrella,Umbrella,0.9975526,True
+webcam_data,18,Umbrella,Umbrella,Umbrella,0.997436,True
+webcam_data,19,Umbrella,Umbrella,Umbrella,0.9998293,True
+webcam_data,10,Water,Water,Water,1.0,True
+webcam_data,11,Water,Water,Water,1.0,True
+webcam_data,12,Water,Water,Water,0.9999993,True
+webcam_data,13,Water,Water,Water,0.9999876,True
+webcam_data,14,Water,Water,Water,1.0,True
+webcam_data,15,Water,Water,Water,0.9999999,True
+webcam_data,16,Water,Water,Water,0.99999976,True
+webcam_data,17,Water,Water,Water,0.9999982,True
+webcam_data,18,Water,Water,Water,1.0,True
+webcam_data,19,Water,Water,Water,1.0,True
+webcam_data,10,We,We,We,0.9999385,True
+webcam_data,11,We,We,We,0.99973243,True
+webcam_data,12,We,We,We,0.9996512,True
+webcam_data,13,We,We,We,0.99973637,True
+webcam_data,14,We,We,We,0.99961543,True
+webcam_data,15,We,We,We,0.9999101,True
+webcam_data,16,We,We,We,0.999841,True
+webcam_data,17,We,We,We,0.9999126,True
+webcam_data,18,We,We,We,0.99976796,True
+webcam_data,19,We,We,We,0.9999528,True
+webcam_data,10,Well done,Well done,Well done,1.0,True
+webcam_data,11,Well done,Well done,Well done,1.0,True
+webcam_data,12,Well done,Well done,Well done,1.0,True
+webcam_data,13,Well done,Well done,Well done,1.0,True
+webcam_data,14,Well done,Well done,Well done,1.0,True
+webcam_data,15,Well done,Well done,Well done,0.99999964,True
+webcam_data,16,Well done,Well done,Well done,1.0,True
+webcam_data,17,Well done,Well done,Well done,1.0,True
+webcam_data,18,Well done,Well done,Well done,1.0,True
+webcam_data,19,Well done,Well done,Well done,1.0,True

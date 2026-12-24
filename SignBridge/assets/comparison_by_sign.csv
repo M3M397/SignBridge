@@ -1,0 +1,29 @@
+word,total,old_correct,new_correct,accepted
+ATM,16,15,16,16
+Absolutely,17,17,17,17
+All,17,13,17,17
+Bed,16,14,16,16
+Bicycle,16,16,16,16
+Both,17,17,17,17
+Bring,38,37,37,38
+Don't touch,18,17,18,18
+Door,20,20,20,20
+Excuse me,36,34,36,36
+Garden,17,6,16,13
+Good morning,16,15,16,16
+Goodbye,37,31,37,37
+Have a good day,18,18,18,18
+Hello,35,35,35,35
+I have a complaint,19,19,19,19
+Mine,17,17,17,17
+Mobile phone,18,0,18,18
+Shampoo,18,18,18,18
+Shower,17,3,17,17
+Thank you,36,33,35,34
+Tissue paper,15,15,15,15
+Toothbrush,17,10,13,9
+Toothpaste,18,1,18,16
+Umbrella,16,15,16,16
+Water,36,36,36,36
+We,18,18,18,18
+Well done,18,18,18,18

@@ -1,0 +1,2812 @@
+source,word,sample,split
+laptop_data,Absolutely,1,train
+laptop_data,Absolutely,10,train
+laptop_data,Absolutely,11,train
+laptop_data,Absolutely,12,train
+laptop_data,Absolutely,13,train
+laptop_data,Absolutely,14,train
+laptop_data,Absolutely,15,train
+laptop_data,Absolutely,16,train
+laptop_data,Absolutely,17,train
+laptop_data,Absolutely,18,train
+laptop_data,Absolutely,19,train
+laptop_data,Absolutely,2,train
+laptop_data,Absolutely,20,train
+laptop_data,Absolutely,21,train
+laptop_data,Absolutely,22,train
+laptop_data,Absolutely,23,train
+laptop_data,Absolutely,24,train
+laptop_data,Absolutely,25,train
+laptop_data,Absolutely,26,train
+laptop_data,Absolutely,27,train
+laptop_data,Absolutely,28,train
+laptop_data,Absolutely,29,train
+laptop_data,Absolutely,3,train
+laptop_data,Absolutely,30,train
+laptop_data,Absolutely,31,train
+laptop_data,Absolutely,32,train
+laptop_data,Absolutely,33,train
+laptop_data,Absolutely,34,train
+laptop_data,Absolutely,35,train
+laptop_data,Absolutely,36,train
+laptop_data,Absolutely,37,train
+laptop_data,Absolutely,38,train
+laptop_data,Absolutely,39,train
+laptop_data,Absolutely,4,train
+laptop_data,Absolutely,40,validation
+laptop_data,Absolutely,41,validation
+laptop_data,Absolutely,42,validation
+laptop_data,Absolutely,43,validation
+laptop_data,Absolutely,44,validation
+laptop_data,Absolutely,45,validation
+laptop_data,Absolutely,46,validation
+laptop_data,Absolutely,47,validation
+laptop_data,Absolutely,48,validation
+laptop_data,Absolutely,49,validation
+laptop_data,Absolutely,5,train
+laptop_data,Absolutely,6,train
+laptop_data,Absolutely,7,train
+laptop_data,Absolutely,8,train
+laptop_data,Absolutely,9,train
+laptop_data,All,0,train
+laptop_data,All,1,train
+laptop_data,All,10,train
+laptop_data,All,11,train
+laptop_data,All,12,train
+laptop_data,All,13,train
+laptop_data,All,14,train
+laptop_data,All,15,train
+laptop_data,All,16,train
+laptop_data,All,17,train
+laptop_data,All,18,train
+laptop_data,All,19,train
+laptop_data,All,2,train
+laptop_data,All,20,train
+laptop_data,All,21,train
+laptop_data,All,22,train
+laptop_data,All,24,train
+laptop_data,All,25,train
+laptop_data,All,26,train
+laptop_data,All,27,train
+laptop_data,All,28,train
+laptop_data,All,29,train
+laptop_data,All,3,train
+laptop_data,All,30,train
+laptop_data,All,31,train
+laptop_data,All,32,train
+laptop_data,All,33,train
+laptop_data,All,34,train
+laptop_data,All,35,train
+laptop_data,All,36,train
+laptop_data,All,37,train
+laptop_data,All,38,train
+laptop_data,All,39,train
+laptop_data,All,4,train
+laptop_data,All,40,validation
+laptop_data,All,41,validation
+laptop_data,All,42,validation
+laptop_data,All,43,validation
+laptop_data,All,44,validation
+laptop_data,All,45,validation
+laptop_data,All,46,validation
+laptop_data,All,47,validation
+laptop_data,All,48,validation
+laptop_data,All,49,validation
+laptop_data,All,5,train
+laptop_data,All,6,train
+laptop_data,All,7,train
+laptop_data,All,8,train
+laptop_data,All,9,train
+laptop_data,ATM,0,train
+laptop_data,ATM,1,train
+laptop_data,ATM,10,train
+laptop_data,ATM,11,train
+laptop_data,ATM,12,train
+laptop_data,ATM,13,train
+laptop_data,ATM,14,train
+laptop_data,ATM,15,train
+laptop_data,ATM,16,train
+laptop_data,ATM,17,train
+laptop_data,ATM,18,train
+laptop_data,ATM,19,train
+laptop_data,ATM,2,train
+laptop_data,ATM,20,train
+laptop_data,ATM,21,train
+laptop_data,ATM,22,train
+laptop_data,ATM,23,train
+laptop_data,ATM,24,train
+laptop_data,ATM,25,train
+laptop_data,ATM,26,train
+laptop_data,ATM,27,train
+laptop_data,ATM,28,train
+laptop_data,ATM,29,train
+laptop_data,ATM,3,train
+laptop_data,ATM,30,train
+laptop_data,ATM,31,train
+laptop_data,ATM,32,train
+laptop_data,ATM,33,train
+laptop_data,ATM,34,train
+laptop_data,ATM,35,train
+laptop_data,ATM,36,train
+laptop_data,ATM,37,train
+laptop_data,ATM,38,train
+laptop_data,ATM,39,train
+laptop_data,ATM,4,train
+laptop_data,ATM,40,validation
+laptop_data,ATM,41,validation
+laptop_data,ATM,42,validation
+laptop_data,ATM,43,validation
+laptop_data,ATM,44,validation
+laptop_data,ATM,45,validation
+laptop_data,ATM,46,validation
+laptop_data,ATM,47,validation
+laptop_data,ATM,48,validation
+laptop_data,ATM,49,validation
+laptop_data,ATM,5,train
+laptop_data,ATM,6,train
+laptop_data,ATM,7,train
+laptop_data,ATM,8,train
+laptop_data,ATM,9,train
+laptop_data,Bed,0,train
+laptop_data,Bed,1,train
+laptop_data,Bed,10,train
+laptop_data,Bed,11,train
+laptop_data,Bed,12,train
+laptop_data,Bed,13,train
+laptop_data,Bed,14,train
+laptop_data,Bed,16,train
+laptop_data,Bed,17,train
+laptop_data,Bed,18,train
+laptop_data,Bed,19,train
+laptop_data,Bed,2,train
+laptop_data,Bed,20,train
+laptop_data,Bed,21,train
+laptop_data,Bed,22,train
+laptop_data,Bed,23,train
+laptop_data,Bed,24,train
+laptop_data,Bed,25,train
+laptop_data,Bed,26,train
+laptop_data,Bed,27,train
+laptop_data,Bed,28,train
+laptop_data,Bed,29,train
+laptop_data,Bed,3,train
+laptop_data,Bed,30,train
+laptop_data,Bed,31,train
+laptop_data,Bed,32,train
+laptop_data,Bed,33,train
+laptop_data,Bed,34,train
+laptop_data,Bed,37,train
+laptop_data,Bed,38,train
+laptop_data,Bed,4,train
+laptop_data,Bed,40,validation
+laptop_data,Bed,41,validation
+laptop_data,Bed,42,validation
+laptop_data,Bed,43,validation
+laptop_data,Bed,44,validation
+laptop_data,Bed,45,validation
+laptop_data,Bed,46,validation
+laptop_data,Bed,47,validation
+laptop_data,Bed,48,validation
+laptop_data,Bed,49,validation
+laptop_data,Bed,5,train
+laptop_data,Bed,6,train
+laptop_data,Bed,7,train
+laptop_data,Bed,8,train
+laptop_data,Bed,9,train
+laptop_data,Bicycle,0,train
+laptop_data,Bicycle,1,train
+laptop_data,Bicycle,10,train
+laptop_data,Bicycle,11,train
+laptop_data,Bicycle,12,train
+laptop_data,Bicycle,13,train
+laptop_data,Bicycle,14,train
+laptop_data,Bicycle,15,train
+laptop_data,Bicycle,16,train
+laptop_data,Bicycle,17,train
+laptop_data,Bicycle,18,train
+laptop_data,Bicycle,19,train
+laptop_data,Bicycle,2,train
+laptop_data,Bicycle,20,train
+laptop_data,Bicycle,21,train
+laptop_data,Bicycle,22,train
+laptop_data,Bicycle,23,train
+laptop_data,Bicycle,24,train
+laptop_data,Bicycle,25,train
+laptop_data,Bicycle,26,train
+laptop_data,Bicycle,27,train
+laptop_data,Bicycle,28,train
+laptop_data,Bicycle,29,train
+laptop_data,Bicycle,3,train
+laptop_data,Bicycle,30,train
+laptop_data,Bicycle,31,train
+laptop_data,Bicycle,32,train
+laptop_data,Bicycle,33,train
+laptop_data,Bicycle,34,train
+laptop_data,Bicycle,35,train
+laptop_data,Bicycle,36,train
+laptop_data,Bicycle,37,train
+laptop_data,Bicycle,38,train
+laptop_data,Bicycle,39,train
+laptop_data,Bicycle,40,validation
+laptop_data,Bicycle,41,validation
+laptop_data,Bicycle,42,validation
+laptop_data,Bicycle,43,validation
+laptop_data,Bicycle,44,validation
+laptop_data,Bicycle,45,validation
+laptop_data,Bicycle,46,validation
+laptop_data,Bicycle,47,validation
+laptop_data,Bicycle,48,validation
+laptop_data,Bicycle,49,validation
+laptop_data,Bicycle,5,train
+laptop_data,Bicycle,6,train
+laptop_data,Bicycle,7,train
+laptop_data,Bicycle,8,train
+laptop_data,Bicycle,9,train
+laptop_data,Both,0,train
+laptop_data,Both,1,train
+laptop_data,Both,10,train
+laptop_data,Both,11,train
+laptop_data,Both,12,train
+laptop_data,Both,13,train
+laptop_data,Both,15,train
+laptop_data,Both,16,train
+laptop_data,Both,17,train
+laptop_data,Both,18,train
+laptop_data,Both,19,train
+laptop_data,Both,2,train
+laptop_data,Both,20,train
+laptop_data,Both,21,train
+laptop_data,Both,22,train
+laptop_data,Both,23,train
+laptop_data,Both,24,train
+laptop_data,Both,25,train
+laptop_data,Both,26,train
+laptop_data,Both,27,train
+laptop_data,Both,28,train
+laptop_data,Both,29,train
+laptop_data,Both,3,train
+laptop_data,Both,31,train
+laptop_data,Both,32,train
+laptop_data,Both,33,train
+laptop_data,Both,34,train
+laptop_data,Both,35,train
+laptop_data,Both,36,train
+laptop_data,Both,37,train
+laptop_data,Both,38,train
+laptop_data,Both,39,train
+laptop_data,Both,4,train
+laptop_data,Both,40,validation
+laptop_data,Both,41,validation
+laptop_data,Both,42,validation
+laptop_data,Both,43,validation
+laptop_data,Both,44,validation
+laptop_data,Both,45,validation
+laptop_data,Both,46,validation
+laptop_data,Both,47,validation
+laptop_data,Both,48,validation
+laptop_data,Both,49,validation
+laptop_data,Both,5,train
+laptop_data,Both,6,train
+laptop_data,Both,7,train
+laptop_data,Both,8,train
+laptop_data,Both,9,train
+laptop_data,Bring,0,train
+laptop_data,Bring,1,train
+laptop_data,Bring,10,train
+laptop_data,Bring,11,train
+laptop_data,Bring,12,train
+laptop_data,Bring,13,train
+laptop_data,Bring,14,train
+laptop_data,Bring,15,train
+laptop_data,Bring,16,train
+laptop_data,Bring,17,train
+laptop_data,Bring,18,train
+laptop_data,Bring,19,train
+laptop_data,Bring,2,train
+laptop_data,Bring,20,train
+laptop_data,Bring,21,train
+laptop_data,Bring,22,train
+laptop_data,Bring,23,train
+laptop_data,Bring,24,train
+laptop_data,Bring,25,train
+laptop_data,Bring,26,train
+laptop_data,Bring,27,train
+laptop_data,Bring,28,train
+laptop_data,Bring,29,train
+laptop_data,Bring,3,train
+laptop_data,Bring,30,train
+laptop_data,Bring,31,train
+laptop_data,Bring,32,train
+laptop_data,Bring,33,train
+laptop_data,Bring,34,train
+laptop_data,Bring,35,train
+laptop_data,Bring,36,train
+laptop_data,Bring,37,train
+laptop_data,Bring,38,train
+laptop_data,Bring,39,train
+laptop_data,Bring,4,train
+laptop_data,Bring,40,validation
+laptop_data,Bring,41,validation
+laptop_data,Bring,42,validation
+laptop_data,Bring,43,validation
+laptop_data,Bring,44,validation
+laptop_data,Bring,45,validation
+laptop_data,Bring,46,validation
+laptop_data,Bring,47,validation
+laptop_data,Bring,48,validation
+laptop_data,Bring,49,validation
+laptop_data,Bring,5,train
+laptop_data,Bring,6,train
+laptop_data,Bring,7,train
+laptop_data,Bring,8,train
+laptop_data,Bring,9,train
+laptop_data,Don't touch,0,train
+laptop_data,Don't touch,10,train
+laptop_data,Don't touch,11,train
+laptop_data,Don't touch,12,train
+laptop_data,Don't touch,13,train
+laptop_data,Don't touch,14,train
+laptop_data,Don't touch,15,train
+laptop_data,Don't touch,17,train
+laptop_data,Don't touch,18,train
+laptop_data,Don't touch,19,train
+laptop_data,Don't touch,2,train
+laptop_data,Don't touch,20,train
+laptop_data,Don't touch,22,train
+laptop_data,Don't touch,23,train
+laptop_data,Don't touch,24,train
+laptop_data,Don't touch,25,train
+laptop_data,Don't touch,26,train
+laptop_data,Don't touch,27,train
+laptop_data,Don't touch,28,train
+laptop_data,Don't touch,29,train
+laptop_data,Don't touch,3,train
+laptop_data,Don't touch,30,train
+laptop_data,Don't touch,31,train
+laptop_data,Don't touch,32,train
+laptop_data,Don't touch,33,train
+laptop_data,Don't touch,34,train
+laptop_data,Don't touch,36,train
+laptop_data,Don't touch,37,train
+laptop_data,Don't touch,4,train
+laptop_data,Don't touch,46,validation
+laptop_data,Don't touch,49,validation
+laptop_data,Don't touch,5,train
+laptop_data,Don't touch,8,train
+laptop_data,Don't touch,9,train
+laptop_data,Door,0,train
+laptop_data,Door,1,train
+laptop_data,Door,10,train
+laptop_data,Door,11,train
+laptop_data,Door,12,train
+laptop_data,Door,13,train
+laptop_data,Door,14,train
+laptop_data,Door,15,train
+laptop_data,Door,16,train
+laptop_data,Door,17,train
+laptop_data,Door,18,train
+laptop_data,Door,19,train
+laptop_data,Door,2,train
+laptop_data,Door,20,train
+laptop_data,Door,21,train
+laptop_data,Door,22,train
+laptop_data,Door,23,train
+laptop_data,Door,24,train
+laptop_data,Door,25,train
+laptop_data,Door,26,train
+laptop_data,Door,27,train
+laptop_data,Door,28,train
+laptop_data,Door,3,train
+laptop_data,Door,30,train
+laptop_data,Door,31,train
+laptop_data,Door,32,train
+laptop_data,Door,33,train
+laptop_data,Door,34,train
+laptop_data,Door,35,train
+laptop_data,Door,38,train
+laptop_data,Door,39,train
+laptop_data,Door,4,train
+laptop_data,Door,40,validation
+laptop_data,Door,41,validation
+laptop_data,Door,43,validation
+laptop_data,Door,44,validation
+laptop_data,Door,45,validation
+laptop_data,Door,46,validation
+laptop_data,Door,47,validation
+laptop_data,Door,48,validation
+laptop_data,Door,49,validation
+laptop_data,Door,5,train
+laptop_data,Door,6,train
+laptop_data,Door,7,train
+laptop_data,Door,8,train
+laptop_data,Door,9,train
+laptop_data,Excuse me,0,train
+laptop_data,Excuse me,1,train
+laptop_data,Excuse me,10,train
+laptop_data,Excuse me,11,train
+laptop_data,Excuse me,12,train
+laptop_data,Excuse me,13,train
+laptop_data,Excuse me,14,train
+laptop_data,Excuse me,15,train
+laptop_data,Excuse me,16,train
+laptop_data,Excuse me,17,train
+laptop_data,Excuse me,18,train
+laptop_data,Excuse me,19,train
+laptop_data,Excuse me,2,train
+laptop_data,Excuse me,20,train
+laptop_data,Excuse me,21,train
+laptop_data,Excuse me,22,train
+laptop_data,Excuse me,23,train
+laptop_data,Excuse me,24,train
+laptop_data,Excuse me,25,train
+laptop_data,Excuse me,26,train
+laptop_data,Excuse me,27,train
+laptop_data,Excuse me,28,train
+laptop_data,Excuse me,29,train
+laptop_data,Excuse me,3,train
+laptop_data,Excuse me,30,train
+laptop_data,Excuse me,31,train
+laptop_data,Excuse me,32,train
+laptop_data,Excuse me,33,train
+laptop_data,Excuse me,34,train
+laptop_data,Excuse me,35,train
+laptop_data,Excuse me,36,train
+laptop_data,Excuse me,37,train
+laptop_data,Excuse me,38,train
+laptop_data,Excuse me,39,train
+laptop_data,Excuse me,4,train
+laptop_data,Excuse me,40,validation
+laptop_data,Excuse me,41,validation
+laptop_data,Excuse me,42,validation
+laptop_data,Excuse me,43,validation
+laptop_data,Excuse me,44,validation
+laptop_data,Excuse me,45,validation
+laptop_data,Excuse me,46,validation
+laptop_data,Excuse me,47,validation
+laptop_data,Excuse me,48,validation
+laptop_data,Excuse me,49,validation
+laptop_data,Excuse me,5,train
+laptop_data,Excuse me,6,train
+laptop_data,Excuse me,7,train
+laptop_data,Excuse me,8,train
+laptop_data,Excuse me,9,train
+laptop_data,Garden,0,train
+laptop_data,Garden,10,train
+laptop_data,Garden,11,train
+laptop_data,Garden,12,train
+laptop_data,Garden,13,train
+laptop_data,Garden,14,train
+laptop_data,Garden,16,train
+laptop_data,Garden,17,train
+laptop_data,Garden,19,train
+laptop_data,Garden,2,train
+laptop_data,Garden,20,train
+laptop_data,Garden,21,train
+laptop_data,Garden,22,train
+laptop_data,Garden,23,train
+laptop_data,Garden,24,train
+laptop_data,Garden,25,train
+laptop_data,Garden,26,train
+laptop_data,Garden,27,train
+laptop_data,Garden,29,train
+laptop_data,Garden,3,train
+laptop_data,Garden,30,train
+laptop_data,Garden,31,train
+laptop_data,Garden,32,train
+laptop_data,Garden,33,train
+laptop_data,Garden,34,train
+laptop_data,Garden,35,train
+laptop_data,Garden,36,train
+laptop_data,Garden,37,train
+laptop_data,Garden,38,train
+laptop_data,Garden,39,train
+laptop_data,Garden,4,train
+laptop_data,Garden,40,validation
+laptop_data,Garden,41,validation
+laptop_data,Garden,42,validation
+laptop_data,Garden,43,validation
+laptop_data,Garden,44,validation
+laptop_data,Garden,45,validation
+laptop_data,Garden,46,validation
+laptop_data,Garden,47,validation
+laptop_data,Garden,48,validation
+laptop_data,Garden,49,validation
+laptop_data,Garden,5,train
+laptop_data,Garden,6,train
+laptop_data,Garden,7,train
+laptop_data,Garden,8,train
+laptop_data,Garden,9,train
+laptop_data,Goodbye,0,train
+laptop_data,Goodbye,1,train
+laptop_data,Goodbye,10,train
+laptop_data,Goodbye,11,train
+laptop_data,Goodbye,12,train
+laptop_data,Goodbye,13,train
+laptop_data,Goodbye,14,train
+laptop_data,Goodbye,15,train
+laptop_data,Goodbye,16,train
+laptop_data,Goodbye,17,train
+laptop_data,Goodbye,18,train
+laptop_data,Goodbye,19,train
+laptop_data,Goodbye,2,train
+laptop_data,Goodbye,20,train
+laptop_data,Goodbye,21,train
+laptop_data,Goodbye,22,train
+laptop_data,Goodbye,23,train
+laptop_data,Goodbye,24,train
+laptop_data,Goodbye,25,train
+laptop_data,Goodbye,26,train
+laptop_data,Goodbye,27,train
+laptop_data,Goodbye,28,train
+laptop_data,Goodbye,29,train
+laptop_data,Goodbye,3,train
+laptop_data,Goodbye,30,train
+laptop_data,Goodbye,31,train
+laptop_data,Goodbye,32,train
+laptop_data,Goodbye,33,train
+laptop_data,Goodbye,34,train
+laptop_data,Goodbye,35,train
+laptop_data,Goodbye,36,train
+laptop_data,Goodbye,37,train
+laptop_data,Goodbye,38,train
+laptop_data,Goodbye,39,train
+laptop_data,Goodbye,4,train
+laptop_data,Goodbye,40,validation
+laptop_data,Goodbye,41,validation
+laptop_data,Goodbye,42,validation
+laptop_data,Goodbye,43,validation
+laptop_data,Goodbye,44,validation
+laptop_data,Goodbye,45,validation
+laptop_data,Goodbye,46,validation
+laptop_data,Goodbye,47,validation
+laptop_data,Goodbye,48,validation
+laptop_data,Goodbye,49,validation
+laptop_data,Goodbye,5,train
+laptop_data,Goodbye,6,train
+laptop_data,Goodbye,7,train
+laptop_data,Goodbye,8,train
+laptop_data,Goodbye,9,train
+laptop_data,Good morning,0,train
+laptop_data,Good morning,1,train
+laptop_data,Good morning,10,train
+laptop_data,Good morning,11,train
+laptop_data,Good morning,12,train
+laptop_data,Good morning,13,train
+laptop_data,Good morning,14,train
+laptop_data,Good morning,15,train
+laptop_data,Good morning,16,train
+laptop_data,Good morning,17,train
+laptop_data,Good morning,18,train
+laptop_data,Good morning,19,train
+laptop_data,Good morning,2,train
+laptop_data,Good morning,20,train
+laptop_data,Good morning,21,train
+laptop_data,Good morning,22,train
+laptop_data,Good morning,24,train
+laptop_data,Good morning,25,train
+laptop_data,Good morning,26,train
+laptop_data,Good morning,28,train
+laptop_data,Good morning,3,train
+laptop_data,Good morning,35,train
+laptop_data,Good morning,36,train
+laptop_data,Good morning,37,train
+laptop_data,Good morning,38,train
+laptop_data,Good morning,4,train
+laptop_data,Good morning,40,validation
+laptop_data,Good morning,41,validation
+laptop_data,Good morning,42,validation
+laptop_data,Good morning,43,validation
+laptop_data,Good morning,46,validation
+laptop_data,Good morning,47,validation
+laptop_data,Good morning,48,validation
+laptop_data,Good morning,49,validation
+laptop_data,Good morning,5,train
+laptop_data,Good morning,6,train
+laptop_data,Good morning,7,train
+laptop_data,Good morning,8,train
+laptop_data,Good morning,9,train
+laptop_data,Have a good day,0,train
+laptop_data,Have a good day,1,train
+laptop_data,Have a good day,10,train
+laptop_data,Have a good day,11,train
+laptop_data,Have a good day,12,train
+laptop_data,Have a good day,13,train
+laptop_data,Have a good day,14,train
+laptop_data,Have a good day,15,train
+laptop_data,Have a good day,16,train
+laptop_data,Have a good day,18,train
+laptop_data,Have a good day,19,train
+laptop_data,Have a good day,23,train
+laptop_data,Have a good day,24,train
+laptop_data,Have a good day,27,train
+laptop_data,Have a good day,3,train
+laptop_data,Have a good day,31,train
+laptop_data,Have a good day,32,train
+laptop_data,Have a good day,34,train
+laptop_data,Have a good day,4,train
+laptop_data,Have a good day,40,validation
+laptop_data,Have a good day,41,validation
+laptop_data,Have a good day,46,validation
+laptop_data,Have a good day,47,validation
+laptop_data,Have a good day,48,validation
+laptop_data,Have a good day,49,validation
+laptop_data,Have a good day,5,train
+laptop_data,Have a good day,6,train
+laptop_data,Have a good day,7,train
+laptop_data,Have a good day,8,train
+laptop_data,Have a good day,9,train
+laptop_data,Hello,0,train
+laptop_data,Hello,1,train
+laptop_data,Hello,10,train
+laptop_data,Hello,11,train
+laptop_data,Hello,12,train
+laptop_data,Hello,13,train
+laptop_data,Hello,14,train
+laptop_data,Hello,15,train
+laptop_data,Hello,16,train
+laptop_data,Hello,17,train
+laptop_data,Hello,18,train
+laptop_data,Hello,19,train
+laptop_data,Hello,2,train
+laptop_data,Hello,20,train
+laptop_data,Hello,21,train
+laptop_data,Hello,22,train
+laptop_data,Hello,23,train
+laptop_data,Hello,24,train
+laptop_data,Hello,25,train
+laptop_data,Hello,26,train
+laptop_data,Hello,27,train
+laptop_data,Hello,28,train
+laptop_data,Hello,29,train
+laptop_data,Hello,3,train
+laptop_data,Hello,30,train
+laptop_data,Hello,31,train
+laptop_data,Hello,32,train
+laptop_data,Hello,33,train
+laptop_data,Hello,34,train
+laptop_data,Hello,35,train
+laptop_data,Hello,36,train
+laptop_data,Hello,37,train
+laptop_data,Hello,38,train
+laptop_data,Hello,39,train
+laptop_data,Hello,4,train
+laptop_data,Hello,40,validation
+laptop_data,Hello,41,validation
+laptop_data,Hello,42,validation
+laptop_data,Hello,43,validation
+laptop_data,Hello,44,validation
+laptop_data,Hello,45,validation
+laptop_data,Hello,46,validation
+laptop_data,Hello,47,validation
+laptop_data,Hello,48,validation
+laptop_data,Hello,49,validation
+laptop_data,Hello,5,train
+laptop_data,Hello,6,train
+laptop_data,Hello,7,train
+laptop_data,Hello,8,train
+laptop_data,Hello,9,train
+laptop_data,I have a complaint,0,train
+laptop_data,I have a complaint,1,train
+laptop_data,I have a complaint,10,train
+laptop_data,I have a complaint,11,train
+laptop_data,I have a complaint,12,train
+laptop_data,I have a complaint,13,train
+laptop_data,I have a complaint,14,train
+laptop_data,I have a complaint,15,train
+laptop_data,I have a complaint,18,train
+laptop_data,I have a complaint,19,train
+laptop_data,I have a complaint,2,train
+laptop_data,I have a complaint,20,train
+laptop_data,I have a complaint,22,train
+laptop_data,I have a complaint,23,train
+laptop_data,I have a complaint,24,train
+laptop_data,I have a complaint,25,train
+laptop_data,I have a complaint,29,train
+laptop_data,I have a complaint,3,train
+laptop_data,I have a complaint,30,train
+laptop_data,I have a complaint,32,train
+laptop_data,I have a complaint,33,train
+laptop_data,I have a complaint,34,train
+laptop_data,I have a complaint,35,train
+laptop_data,I have a complaint,36,train
+laptop_data,I have a complaint,37,train
+laptop_data,I have a complaint,38,train
+laptop_data,I have a complaint,39,train
+laptop_data,I have a complaint,4,train
+laptop_data,I have a complaint,41,validation
+laptop_data,I have a complaint,42,validation
+laptop_data,I have a complaint,43,validation
+laptop_data,I have a complaint,44,validation
+laptop_data,I have a complaint,45,validation
+laptop_data,I have a complaint,46,validation
+laptop_data,I have a complaint,47,validation
+laptop_data,I have a complaint,48,validation
+laptop_data,I have a complaint,49,validation
+laptop_data,I have a complaint,5,train
+laptop_data,I have a complaint,6,train
+laptop_data,I have a complaint,7,train
+laptop_data,I have a complaint,8,train
+laptop_data,I have a complaint,9,train
+laptop_data,Mine,0,train
+laptop_data,Mine,1,train
+laptop_data,Mine,10,train
+laptop_data,Mine,11,train
+laptop_data,Mine,13,train
+laptop_data,Mine,15,train
+laptop_data,Mine,17,train
+laptop_data,Mine,18,train
+laptop_data,Mine,19,train
+laptop_data,Mine,2,train
+laptop_data,Mine,23,train
+laptop_data,Mine,24,train
+laptop_data,Mine,25,train
+laptop_data,Mine,26,train
+laptop_data,Mine,27,train
+laptop_data,Mine,28,train
+laptop_data,Mine,29,train
+laptop_data,Mine,3,train
+laptop_data,Mine,30,train
+laptop_data,Mine,31,train
+laptop_data,Mine,32,train
+laptop_data,Mine,33,train
+laptop_data,Mine,34,train
+laptop_data,Mine,35,train
+laptop_data,Mine,36,train
+laptop_data,Mine,37,train
+laptop_data,Mine,38,train
+laptop_data,Mine,39,train
+laptop_data,Mine,4,train
+laptop_data,Mine,40,validation
+laptop_data,Mine,41,validation
+laptop_data,Mine,42,validation
+laptop_data,Mine,43,validation
+laptop_data,Mine,44,validation
+laptop_data,Mine,45,validation
+laptop_data,Mine,46,validation
+laptop_data,Mine,47,validation
+laptop_data,Mine,48,validation
+laptop_data,Mine,49,validation
+laptop_data,Mine,5,train
+laptop_data,Mine,6,train
+laptop_data,Mine,7,train
+laptop_data,Mine,8,train
+laptop_data,Mine,9,train
+laptop_data,Mobile phone,0,train
+laptop_data,Mobile phone,1,train
+laptop_data,Mobile phone,10,train
+laptop_data,Mobile phone,11,train
+laptop_data,Mobile phone,12,train
+laptop_data,Mobile phone,13,train
+laptop_data,Mobile phone,14,train
+laptop_data,Mobile phone,15,train
+laptop_data,Mobile phone,16,train
+laptop_data,Mobile phone,17,train
+laptop_data,Mobile phone,18,train
+laptop_data,Mobile phone,19,train
+laptop_data,Mobile phone,2,train
+laptop_data,Mobile phone,20,train
+laptop_data,Mobile phone,21,train
+laptop_data,Mobile phone,22,train
+laptop_data,Mobile phone,23,train
+laptop_data,Mobile phone,24,train
+laptop_data,Mobile phone,25,train
+laptop_data,Mobile phone,26,train
+laptop_data,Mobile phone,27,train
+laptop_data,Mobile phone,28,train
+laptop_data,Mobile phone,29,train
+laptop_data,Mobile phone,3,train
+laptop_data,Mobile phone,30,train
+laptop_data,Mobile phone,31,train
+laptop_data,Mobile phone,32,train
+laptop_data,Mobile phone,33,train
+laptop_data,Mobile phone,34,train
+laptop_data,Mobile phone,35,train
+laptop_data,Mobile phone,36,train
+laptop_data,Mobile phone,37,train
+laptop_data,Mobile phone,38,train
+laptop_data,Mobile phone,39,train
+laptop_data,Mobile phone,4,train
+laptop_data,Mobile phone,40,validation
+laptop_data,Mobile phone,41,validation
+laptop_data,Mobile phone,42,validation
+laptop_data,Mobile phone,43,validation
+laptop_data,Mobile phone,44,validation
+laptop_data,Mobile phone,45,validation
+laptop_data,Mobile phone,46,validation
+laptop_data,Mobile phone,47,validation
+laptop_data,Mobile phone,48,validation
+laptop_data,Mobile phone,49,validation
+laptop_data,Mobile phone,5,train
+laptop_data,Mobile phone,6,train
+laptop_data,Mobile phone,7,train
+laptop_data,Mobile phone,8,train
+laptop_data,Mobile phone,9,train
+laptop_data,Shampoo,0,train
+laptop_data,Shampoo,1,train
+laptop_data,Shampoo,10,train
+laptop_data,Shampoo,11,train
+laptop_data,Shampoo,12,train
+laptop_data,Shampoo,13,train
+laptop_data,Shampoo,14,train
+laptop_data,Shampoo,15,train
+laptop_data,Shampoo,16,train
+laptop_data,Shampoo,17,train
+laptop_data,Shampoo,18,train
+laptop_data,Shampoo,19,train
+laptop_data,Shampoo,2,train
+laptop_data,Shampoo,20,train
+laptop_data,Shampoo,21,train
+laptop_data,Shampoo,22,train
+laptop_data,Shampoo,23,train
+laptop_data,Shampoo,24,train
+laptop_data,Shampoo,25,train
+laptop_data,Shampoo,26,train
+laptop_data,Shampoo,27,train
+laptop_data,Shampoo,28,train
+laptop_data,Shampoo,29,train
+laptop_data,Shampoo,3,train
+laptop_data,Shampoo,30,train
+laptop_data,Shampoo,31,train
+laptop_data,Shampoo,32,train
+laptop_data,Shampoo,33,train
+laptop_data,Shampoo,34,train
+laptop_data,Shampoo,35,train
+laptop_data,Shampoo,36,train
+laptop_data,Shampoo,37,train
+laptop_data,Shampoo,38,train
+laptop_data,Shampoo,39,train
+laptop_data,Shampoo,4,train
+laptop_data,Shampoo,40,validation
+laptop_data,Shampoo,41,validation
+laptop_data,Shampoo,42,validation
+laptop_data,Shampoo,43,validation
+laptop_data,Shampoo,44,validation
+laptop_data,Shampoo,45,validation
+laptop_data,Shampoo,46,validation
+laptop_data,Shampoo,47,validation
+laptop_data,Shampoo,48,validation
+laptop_data,Shampoo,49,validation
+laptop_data,Shampoo,5,train
+laptop_data,Shampoo,6,train
+laptop_data,Shampoo,7,train
+laptop_data,Shampoo,8,train
+laptop_data,Shampoo,9,train
+laptop_data,Shower,0,train
+laptop_data,Shower,10,train
+laptop_data,Shower,12,train
+laptop_data,Shower,13,train
+laptop_data,Shower,14,train
+laptop_data,Shower,15,train
+laptop_data,Shower,16,train
+laptop_data,Shower,17,train
+laptop_data,Shower,18,train
+laptop_data,Shower,19,train
+laptop_data,Shower,2,train
+laptop_data,Shower,20,train
+laptop_data,Shower,21,train
+laptop_data,Shower,22,train
+laptop_data,Shower,25,train
+laptop_data,Shower,26,train
+laptop_data,Shower,27,train
+laptop_data,Shower,28,train
+laptop_data,Shower,29,train
+laptop_data,Shower,30,train
+laptop_data,Shower,31,train
+laptop_data,Shower,32,train
+laptop_data,Shower,33,train
+laptop_data,Shower,34,train
+laptop_data,Shower,35,train
+laptop_data,Shower,36,train
+laptop_data,Shower,37,train
+laptop_data,Shower,38,train
+laptop_data,Shower,39,train
+laptop_data,Shower,4,train
+laptop_data,Shower,40,validation
+laptop_data,Shower,41,validation
+laptop_data,Shower,42,validation
+laptop_data,Shower,43,validation
+laptop_data,Shower,44,validation
+laptop_data,Shower,45,validation
+laptop_data,Shower,46,validation
+laptop_data,Shower,47,validation
+laptop_data,Shower,48,validation
+laptop_data,Shower,49,validation
+laptop_data,Shower,5,train
+laptop_data,Thank you,0,train
+laptop_data,Thank you,1,train
+laptop_data,Thank you,10,train
+laptop_data,Thank you,11,train
+laptop_data,Thank you,12,train
+laptop_data,Thank you,13,train
+laptop_data,Thank you,14,train
+laptop_data,Thank you,15,train
+laptop_data,Thank you,16,train
+laptop_data,Thank you,17,train
+laptop_data,Thank you,18,train
+laptop_data,Thank you,19,train
+laptop_data,Thank you,2,train
+laptop_data,Thank you,20,train
+laptop_data,Thank you,21,train
+laptop_data,Thank you,22,train
+laptop_data,Thank you,23,train
+laptop_data,Thank you,24,train
+laptop_data,Thank you,25,train
+laptop_data,Thank you,26,train
+laptop_data,Thank you,27,train
+laptop_data,Thank you,28,train
+laptop_data,Thank you,29,train
+laptop_data,Thank you,3,train
+laptop_data,Thank you,30,train
+laptop_data,Thank you,31,train
+laptop_data,Thank you,32,train
+laptop_data,Thank you,33,train
+laptop_data,Thank you,34,train
+laptop_data,Thank you,35,train
+laptop_data,Thank you,36,train
+laptop_data,Thank you,37,train
+laptop_data,Thank you,38,train
+laptop_data,Thank you,39,train
+laptop_data,Thank you,4,train
+laptop_data,Thank you,40,validation
+laptop_data,Thank you,41,validation
+laptop_data,Thank you,42,validation
+laptop_data,Thank you,43,validation
+laptop_data,Thank you,44,validation
+laptop_data,Thank you,45,validation
+laptop_data,Thank you,46,validation
+laptop_data,Thank you,47,validation
+laptop_data,Thank you,48,validation
+laptop_data,Thank you,49,validation
+laptop_data,Thank you,5,train
+laptop_data,Thank you,6,train
+laptop_data,Thank you,7,train
+laptop_data,Thank you,8,train
+laptop_data,Thank you,9,train
+laptop_data,Tissue paper,1,train
+laptop_data,Tissue paper,10,train
+laptop_data,Tissue paper,11,train
+laptop_data,Tissue paper,12,train
+laptop_data,Tissue paper,13,train
+laptop_data,Tissue paper,14,train
+laptop_data,Tissue paper,15,train
+laptop_data,Tissue paper,16,train
+laptop_data,Tissue paper,17,train
+laptop_data,Tissue paper,18,train
+laptop_data,Tissue paper,19,train
+laptop_data,Tissue paper,2,train
+laptop_data,Tissue paper,20,train
+laptop_data,Tissue paper,21,train
+laptop_data,Tissue paper,22,train
+laptop_data,Tissue paper,23,train
+laptop_data,Tissue paper,24,train
+laptop_data,Tissue paper,25,train
+laptop_data,Tissue paper,26,train
+laptop_data,Tissue paper,27,train
+laptop_data,Tissue paper,28,train
+laptop_data,Tissue paper,3,train
+laptop_data,Tissue paper,30,train
+laptop_data,Tissue paper,31,train
+laptop_data,Tissue paper,32,train
+laptop_data,Tissue paper,33,train
+laptop_data,Tissue paper,34,train
+laptop_data,Tissue paper,35,train
+laptop_data,Tissue paper,36,train
+laptop_data,Tissue paper,37,train
+laptop_data,Tissue paper,38,train
+laptop_data,Tissue paper,39,train
+laptop_data,Tissue paper,4,train
+laptop_data,Tissue paper,40,validation
+laptop_data,Tissue paper,41,validation
+laptop_data,Tissue paper,43,validation
+laptop_data,Tissue paper,44,validation
+laptop_data,Tissue paper,45,validation
+laptop_data,Tissue paper,46,validation
+laptop_data,Tissue paper,47,validation
+laptop_data,Tissue paper,48,validation
+laptop_data,Tissue paper,49,validation
+laptop_data,Tissue paper,5,train
+laptop_data,Tissue paper,6,train
+laptop_data,Tissue paper,7,train
+laptop_data,Tissue paper,8,train
+laptop_data,Tissue paper,9,train
+laptop_data,Toothbrush,0,train
+laptop_data,Toothbrush,1,train
+laptop_data,Toothbrush,10,train
+laptop_data,Toothbrush,11,train
+laptop_data,Toothbrush,12,train
+laptop_data,Toothbrush,13,train
+laptop_data,Toothbrush,14,train
+laptop_data,Toothbrush,15,train
+laptop_data,Toothbrush,16,train
+laptop_data,Toothbrush,17,train
+laptop_data,Toothbrush,18,train
+laptop_data,Toothbrush,19,train
+laptop_data,Toothbrush,2,train
+laptop_data,Toothbrush,20,train
+laptop_data,Toothbrush,21,train
+laptop_data,Toothbrush,22,train
+laptop_data,Toothbrush,23,train
+laptop_data,Toothbrush,24,train
+laptop_data,Toothbrush,25,train
+laptop_data,Toothbrush,26,train
+laptop_data,Toothbrush,27,train
+laptop_data,Toothbrush,28,train
+laptop_data,Toothbrush,29,train
+laptop_data,Toothbrush,3,train
+laptop_data,Toothbrush,30,train
+laptop_data,Toothbrush,31,train
+laptop_data,Toothbrush,32,train
+laptop_data,Toothbrush,33,train
+laptop_data,Toothbrush,34,train
+laptop_data,Toothbrush,35,train
+laptop_data,Toothbrush,36,train
+laptop_data,Toothbrush,37,train
+laptop_data,Toothbrush,38,train
+laptop_data,Toothbrush,39,train
+laptop_data,Toothbrush,4,train
+laptop_data,Toothbrush,40,validation
+laptop_data,Toothbrush,41,validation
+laptop_data,Toothbrush,42,validation
+laptop_data,Toothbrush,43,validation
+laptop_data,Toothbrush,44,validation
+laptop_data,Toothbrush,45,validation
+laptop_data,Toothbrush,46,validation
+laptop_data,Toothbrush,47,validation
+laptop_data,Toothbrush,48,validation
+laptop_data,Toothbrush,49,validation
+laptop_data,Toothbrush,5,train
+laptop_data,Toothbrush,6,train
+laptop_data,Toothbrush,7,train
+laptop_data,Toothbrush,8,train
+laptop_data,Toothbrush,9,train
+laptop_data,Toothpaste,0,train
+laptop_data,Toothpaste,1,train
+laptop_data,Toothpaste,10,train
+laptop_data,Toothpaste,11,train
+laptop_data,Toothpaste,12,train
+laptop_data,Toothpaste,13,train
+laptop_data,Toothpaste,14,train
+laptop_data,Toothpaste,15,train
+laptop_data,Toothpaste,16,train
+laptop_data,Toothpaste,17,train
+laptop_data,Toothpaste,18,train
+laptop_data,Toothpaste,19,train
+laptop_data,Toothpaste,2,train
+laptop_data,Toothpaste,20,train
+laptop_data,Toothpaste,21,train
+laptop_data,Toothpaste,22,train
+laptop_data,Toothpaste,23,train
+laptop_data,Toothpaste,24,train
+laptop_data,Toothpaste,25,train
+laptop_data,Toothpaste,26,train
+laptop_data,Toothpaste,27,train
+laptop_data,Toothpaste,28,train
+laptop_data,Toothpaste,29,train
+laptop_data,Toothpaste,3,train
+laptop_data,Toothpaste,30,train
+laptop_data,Toothpaste,31,train
+laptop_data,Toothpaste,32,train
+laptop_data,Toothpaste,33,train
+laptop_data,Toothpaste,34,train
+laptop_data,Toothpaste,35,train
+laptop_data,Toothpaste,36,train
+laptop_data,Toothpaste,37,train
+laptop_data,Toothpaste,38,train
+laptop_data,Toothpaste,39,train
+laptop_data,Toothpaste,4,train
+laptop_data,Toothpaste,40,validation
+laptop_data,Toothpaste,41,validation
+laptop_data,Toothpaste,42,validation
+laptop_data,Toothpaste,43,validation
+laptop_data,Toothpaste,44,validation
+laptop_data,Toothpaste,45,validation
+laptop_data,Toothpaste,46,validation
+laptop_data,Toothpaste,47,validation
+laptop_data,Toothpaste,48,validation
+laptop_data,Toothpaste,49,validation
+laptop_data,Toothpaste,5,train
+laptop_data,Toothpaste,6,train
+laptop_data,Toothpaste,7,train
+laptop_data,Toothpaste,8,train
+laptop_data,Toothpaste,9,train
+laptop_data,Umbrella,0,train
+laptop_data,Umbrella,1,train
+laptop_data,Umbrella,10,train
+laptop_data,Umbrella,11,train
+laptop_data,Umbrella,12,train
+laptop_data,Umbrella,13,train
+laptop_data,Umbrella,14,train
+laptop_data,Umbrella,15,train
+laptop_data,Umbrella,16,train
+laptop_data,Umbrella,17,train
+laptop_data,Umbrella,18,train
+laptop_data,Umbrella,19,train
+laptop_data,Umbrella,2,train
+laptop_data,Umbrella,20,train
+laptop_data,Umbrella,21,train
+laptop_data,Umbrella,22,train
+laptop_data,Umbrella,23,train
+laptop_data,Umbrella,24,train
+laptop_data,Umbrella,25,train
+laptop_data,Umbrella,26,train
+laptop_data,Umbrella,27,train
+laptop_data,Umbrella,28,train
+laptop_data,Umbrella,3,train
+laptop_data,Umbrella,30,train
+laptop_data,Umbrella,31,train
+laptop_data,Umbrella,32,train
+laptop_data,Umbrella,33,train
+laptop_data,Umbrella,34,train
+laptop_data,Umbrella,35,train
+laptop_data,Umbrella,36,train
+laptop_data,Umbrella,37,train
+laptop_data,Umbrella,38,train
+laptop_data,Umbrella,39,train
+laptop_data,Umbrella,4,train
+laptop_data,Umbrella,40,validation
+laptop_data,Umbrella,41,validation
+laptop_data,Umbrella,42,validation
+laptop_data,Umbrella,43,validation
+laptop_data,Umbrella,44,validation
+laptop_data,Umbrella,45,validation
+laptop_data,Umbrella,46,validation
+laptop_data,Umbrella,47,validation
+laptop_data,Umbrella,48,validation
+laptop_data,Umbrella,49,validation
+laptop_data,Umbrella,5,train
+laptop_data,Umbrella,6,train
+laptop_data,Umbrella,8,train
+laptop_data,Water,0,train
+laptop_data,Water,1,train
+laptop_data,Water,10,train
+laptop_data,Water,11,train
+laptop_data,Water,12,train
+laptop_data,Water,13,train
+laptop_data,Water,14,train
+laptop_data,Water,15,train
+laptop_data,Water,16,train
+laptop_data,Water,17,train
+laptop_data,Water,18,train
+laptop_data,Water,19,train
+laptop_data,Water,2,train
+laptop_data,Water,20,train
+laptop_data,Water,21,train
+laptop_data,Water,22,train
+laptop_data,Water,23,train
+laptop_data,Water,24,train
+laptop_data,Water,25,train
+laptop_data,Water,26,train
+laptop_data,Water,27,train
+laptop_data,Water,28,train
+laptop_data,Water,29,train
+laptop_data,Water,3,train
+laptop_data,Water,30,train
+laptop_data,Water,31,train
+laptop_data,Water,32,train
+laptop_data,Water,33,train
+laptop_data,Water,34,train
+laptop_data,Water,35,train
+laptop_data,Water,36,train
+laptop_data,Water,37,train
+laptop_data,Water,38,train
+laptop_data,Water,39,train
+laptop_data,Water,4,train
+laptop_data,Water,40,validation
+laptop_data,Water,41,validation
+laptop_data,Water,42,validation
+laptop_data,Water,43,validation
+laptop_data,Water,44,validation
+laptop_data,Water,45,validation
+laptop_data,Water,46,validation
+laptop_data,Water,47,validation
+laptop_data,Water,48,validation
+laptop_data,Water,49,validation
+laptop_data,Water,5,train
+laptop_data,Water,6,train
+laptop_data,Water,7,train
+laptop_data,Water,8,train
+laptop_data,Water,9,train
+laptop_data,We,11,train
+laptop_data,We,12,train
+laptop_data,We,13,train
+laptop_data,We,14,train
+laptop_data,We,16,train
+laptop_data,We,20,train
+laptop_data,We,21,train
+laptop_data,We,22,train
+laptop_data,We,23,train
+laptop_data,We,24,train
+laptop_data,We,25,train
+laptop_data,We,26,train
+laptop_data,We,29,train
+laptop_data,We,30,train
+laptop_data,We,31,train
+laptop_data,We,32,train
+laptop_data,We,33,train
+laptop_data,We,34,train
+laptop_data,We,35,train
+laptop_data,We,36,train
+laptop_data,We,38,train
+laptop_data,We,4,train
+laptop_data,We,40,validation
+laptop_data,We,44,validation
+laptop_data,We,45,validation
+laptop_data,We,46,validation
+laptop_data,We,47,validation
+laptop_data,We,48,validation
+laptop_data,We,49,validation
+laptop_data,Well done,0,train
+laptop_data,Well done,1,train
+laptop_data,Well done,10,train
+laptop_data,Well done,11,train
+laptop_data,Well done,12,train
+laptop_data,Well done,13,train
+laptop_data,Well done,14,train
+laptop_data,Well done,15,train
+laptop_data,Well done,16,train
+laptop_data,Well done,18,train
+laptop_data,Well done,19,train
+laptop_data,Well done,2,train
+laptop_data,Well done,20,train
+laptop_data,Well done,21,train
+laptop_data,Well done,22,train
+laptop_data,Well done,23,train
+laptop_data,Well done,24,train
+laptop_data,Well done,25,train
+laptop_data,Well done,26,train
+laptop_data,Well done,27,train
+laptop_data,Well done,28,train
+laptop_data,Well done,29,train
+laptop_data,Well done,3,train
+laptop_data,Well done,30,train
+laptop_data,Well done,31,train
+laptop_data,Well done,32,train
+laptop_data,Well done,33,train
+laptop_data,Well done,34,train
+laptop_data,Well done,35,train
+laptop_data,Well done,36,train
+laptop_data,Well done,37,train
+laptop_data,Well done,38,train
+laptop_data,Well done,39,train
+laptop_data,Well done,4,train
+laptop_data,Well done,40,validation
+laptop_data,Well done,41,validation
+laptop_data,Well done,42,validation
+laptop_data,Well done,43,validation
+laptop_data,Well done,44,validation
+laptop_data,Well done,45,validation
+laptop_data,Well done,46,validation
+laptop_data,Well done,47,validation
+laptop_data,Well done,48,validation
+laptop_data,Well done,49,validation
+laptop_data,Well done,5,train
+laptop_data,Well done,6,train
+laptop_data,Well done,7,train
+laptop_data,Well done,8,train
+laptop_data,Well done,9,train
+mobile_data,Absolutely,0,train
+mobile_data,Absolutely,1,train
+mobile_data,Absolutely,10,train
+mobile_data,Absolutely,12,train
+mobile_data,Absolutely,13,train
+mobile_data,Absolutely,14,train
+mobile_data,Absolutely,15,train
+mobile_data,Absolutely,16,train
+mobile_data,Absolutely,17,train
+mobile_data,Absolutely,18,train
+mobile_data,Absolutely,19,train
+mobile_data,Absolutely,2,train
+mobile_data,Absolutely,20,validation
+mobile_data,Absolutely,21,validation
+mobile_data,Absolutely,22,validation
+mobile_data,Absolutely,23,validation
+mobile_data,Absolutely,24,test
+mobile_data,Absolutely,25,test
+mobile_data,Absolutely,26,test
+mobile_data,Absolutely,27,test
+mobile_data,Absolutely,28,test
+mobile_data,Absolutely,29,test
+mobile_data,Absolutely,3,train
+mobile_data,Absolutely,30,test
+mobile_data,Absolutely,4,train
+mobile_data,Absolutely,7,train
+mobile_data,Absolutely,8,train
+mobile_data,Absolutely,9,train
+mobile_data,All,0,train
+mobile_data,All,1,train
+mobile_data,All,10,train
+mobile_data,All,11,train
+mobile_data,All,12,train
+mobile_data,All,13,train
+mobile_data,All,14,train
+mobile_data,All,15,train
+mobile_data,All,16,train
+mobile_data,All,17,train
+mobile_data,All,18,train
+mobile_data,All,19,train
+mobile_data,All,2,train
+mobile_data,All,20,validation
+mobile_data,All,21,validation
+mobile_data,All,23,validation
+mobile_data,All,24,test
+mobile_data,All,25,test
+mobile_data,All,26,test
+mobile_data,All,27,test
+mobile_data,All,28,test
+mobile_data,All,29,test
+mobile_data,All,3,train
+mobile_data,All,30,test
+mobile_data,All,32,test
+mobile_data,All,4,train
+mobile_data,All,5,train
+mobile_data,All,6,train
+mobile_data,All,7,train
+mobile_data,All,8,train
+mobile_data,All,9,train
+mobile_data,ATM,0,train
+mobile_data,ATM,1,train
+mobile_data,ATM,10,train
+mobile_data,ATM,11,train
+mobile_data,ATM,12,train
+mobile_data,ATM,13,train
+mobile_data,ATM,14,train
+mobile_data,ATM,15,train
+mobile_data,ATM,16,train
+mobile_data,ATM,17,train
+mobile_data,ATM,18,train
+mobile_data,ATM,19,train
+mobile_data,ATM,2,train
+mobile_data,ATM,20,validation
+mobile_data,ATM,21,validation
+mobile_data,ATM,22,validation
+mobile_data,ATM,23,validation
+mobile_data,ATM,24,test
+mobile_data,ATM,25,test
+mobile_data,ATM,26,test
+mobile_data,ATM,27,test
+mobile_data,ATM,28,test
+mobile_data,ATM,29,test
+mobile_data,ATM,3,train
+mobile_data,ATM,4,train
+mobile_data,ATM,5,train
+mobile_data,ATM,6,train
+mobile_data,ATM,7,train
+mobile_data,ATM,8,train
+mobile_data,ATM,9,train
+mobile_data,Bed,0,train
+mobile_data,Bed,1,train
+mobile_data,Bed,10,train
+mobile_data,Bed,11,train
+mobile_data,Bed,12,train
+mobile_data,Bed,13,train
+mobile_data,Bed,14,train
+mobile_data,Bed,15,train
+mobile_data,Bed,16,train
+mobile_data,Bed,17,train
+mobile_data,Bed,18,train
+mobile_data,Bed,19,train
+mobile_data,Bed,2,train
+mobile_data,Bed,20,validation
+mobile_data,Bed,21,validation
+mobile_data,Bed,22,validation
+mobile_data,Bed,23,validation
+mobile_data,Bed,24,test
+mobile_data,Bed,25,test
+mobile_data,Bed,26,test
+mobile_data,Bed,27,test
+mobile_data,Bed,28,test
+mobile_data,Bed,29,test
+mobile_data,Bed,3,train
+mobile_data,Bed,4,train
+mobile_data,Bed,5,train
+mobile_data,Bed,6,train
+mobile_data,Bed,7,train
+mobile_data,Bed,8,train
+mobile_data,Bed,9,train
+mobile_data,Bicycle,0,train
+mobile_data,Bicycle,1,train
+mobile_data,Bicycle,10,train
+mobile_data,Bicycle,11,train
+mobile_data,Bicycle,12,train
+mobile_data,Bicycle,13,train
+mobile_data,Bicycle,14,train
+mobile_data,Bicycle,15,train
+mobile_data,Bicycle,16,train
+mobile_data,Bicycle,17,train
+mobile_data,Bicycle,18,train
+mobile_data,Bicycle,19,train
+mobile_data,Bicycle,2,train
+mobile_data,Bicycle,20,validation
+mobile_data,Bicycle,21,validation
+mobile_data,Bicycle,22,validation
+mobile_data,Bicycle,23,validation
+mobile_data,Bicycle,24,test
+mobile_data,Bicycle,25,test
+mobile_data,Bicycle,26,test
+mobile_data,Bicycle,27,test
+mobile_data,Bicycle,28,test
+mobile_data,Bicycle,29,test
+mobile_data,Bicycle,3,train
+mobile_data,Bicycle,4,train
+mobile_data,Bicycle,5,train
+mobile_data,Bicycle,6,train
+mobile_data,Bicycle,7,train
+mobile_data,Bicycle,8,train
+mobile_data,Bicycle,9,train
+mobile_data,Both,0,train
+mobile_data,Both,1,train
+mobile_data,Both,10,train
+mobile_data,Both,11,train
+mobile_data,Both,12,train
+mobile_data,Both,13,train
+mobile_data,Both,14,train
+mobile_data,Both,15,train
+mobile_data,Both,16,train
+mobile_data,Both,17,train
+mobile_data,Both,18,train
+mobile_data,Both,2,train
+mobile_data,Both,20,validation
+mobile_data,Both,21,validation
+mobile_data,Both,22,validation
+mobile_data,Both,23,validation
+mobile_data,Both,24,test
+mobile_data,Both,25,test
+mobile_data,Both,26,test
+mobile_data,Both,27,test
+mobile_data,Both,28,test
+mobile_data,Both,29,test
+mobile_data,Both,3,train
+mobile_data,Both,31,test
+mobile_data,Both,4,train
+mobile_data,Both,5,train
+mobile_data,Both,6,train
+mobile_data,Both,7,train
+mobile_data,Both,8,train
+mobile_data,Both,9,train
+mobile_data,Bring,0,train
+mobile_data,Bring,1,train
+mobile_data,Bring,10,train
+mobile_data,Bring,11,train
+mobile_data,Bring,12,train
+mobile_data,Bring,14,train
+mobile_data,Bring,15,train
+mobile_data,Bring,16,train
+mobile_data,Bring,17,train
+mobile_data,Bring,18,train
+mobile_data,Bring,19,train
+mobile_data,Bring,2,train
+mobile_data,Bring,20,validation
+mobile_data,Bring,21,validation
+mobile_data,Bring,22,validation
+mobile_data,Bring,23,validation
+mobile_data,Bring,24,test
+mobile_data,Bring,25,test
+mobile_data,Bring,26,test
+mobile_data,Bring,27,test
+mobile_data,Bring,28,test
+mobile_data,Bring,29,test
+mobile_data,Bring,30,test
+mobile_data,Bring,31,test
+mobile_data,Bring,32,test
+mobile_data,Bring,33,test
+mobile_data,Bring,34,test
+mobile_data,Bring,35,test
+mobile_data,Bring,36,test
+mobile_data,Bring,37,test
+mobile_data,Bring,38,test
+mobile_data,Bring,39,test
+mobile_data,Bring,4,train
+mobile_data,Bring,40,test
+mobile_data,Bring,41,test
+mobile_data,Bring,42,test
+mobile_data,Bring,43,test
+mobile_data,Bring,44,test
+mobile_data,Bring,45,test
+mobile_data,Bring,46,test
+mobile_data,Bring,47,test
+mobile_data,Bring,48,test
+mobile_data,Bring,49,test
+mobile_data,Bring,5,train
+mobile_data,Bring,50,test
+mobile_data,Bring,51,test
+mobile_data,Bring,6,train
+mobile_data,Bring,7,train
+mobile_data,Bring,8,train
+mobile_data,Bring,9,train
+mobile_data,Don't touch,0,train
+mobile_data,Don't touch,1,train
+mobile_data,Don't touch,10,train
+mobile_data,Don't touch,11,train
+mobile_data,Don't touch,12,train
+mobile_data,Don't touch,13,train
+mobile_data,Don't touch,14,train
+mobile_data,Don't touch,15,train
+mobile_data,Don't touch,16,train
+mobile_data,Don't touch,17,train
+mobile_data,Don't touch,18,train
+mobile_data,Don't touch,19,train
+mobile_data,Don't touch,2,train
+mobile_data,Don't touch,20,validation
+mobile_data,Don't touch,21,validation
+mobile_data,Don't touch,22,validation
+mobile_data,Don't touch,23,validation
+mobile_data,Don't touch,24,test
+mobile_data,Don't touch,25,test
+mobile_data,Don't touch,26,test
+mobile_data,Don't touch,27,test
+mobile_data,Don't touch,28,test
+mobile_data,Don't touch,29,test
+mobile_data,Don't touch,3,train
+mobile_data,Don't touch,30,test
+mobile_data,Don't touch,31,test
+mobile_data,Don't touch,4,train
+mobile_data,Don't touch,5,train
+mobile_data,Don't touch,6,train
+mobile_data,Don't touch,7,train
+mobile_data,Don't touch,8,train
+mobile_data,Don't touch,9,train
+mobile_data,Door,0,train
+mobile_data,Door,1,train
+mobile_data,Door,10,train
+mobile_data,Door,11,train
+mobile_data,Door,12,train
+mobile_data,Door,13,train
+mobile_data,Door,14,train
+mobile_data,Door,15,train
+mobile_data,Door,16,train
+mobile_data,Door,17,train
+mobile_data,Door,18,train
+mobile_data,Door,19,train
+mobile_data,Door,2,train
+mobile_data,Door,20,validation
+mobile_data,Door,22,validation
+mobile_data,Door,23,validation
+mobile_data,Door,24,test
+mobile_data,Door,25,test
+mobile_data,Door,26,test
+mobile_data,Door,27,test
+mobile_data,Door,28,test
+mobile_data,Door,29,test
+mobile_data,Door,3,train
+mobile_data,Door,30,test
+mobile_data,Door,31,test
+mobile_data,Door,32,test
+mobile_data,Door,33,test
+mobile_data,Door,4,train
+mobile_data,Door,5,train
+mobile_data,Door,6,train
+mobile_data,Door,7,train
+mobile_data,Door,8,train
+mobile_data,Door,9,train
+mobile_data,Excuse me,0,train
+mobile_data,Excuse me,1,train
+mobile_data,Excuse me,10,train
+mobile_data,Excuse me,11,train
+mobile_data,Excuse me,12,train
+mobile_data,Excuse me,13,train
+mobile_data,Excuse me,14,train
+mobile_data,Excuse me,15,train
+mobile_data,Excuse me,16,train
+mobile_data,Excuse me,17,train
+mobile_data,Excuse me,18,train
+mobile_data,Excuse me,19,train
+mobile_data,Excuse me,2,train
+mobile_data,Excuse me,20,validation
+mobile_data,Excuse me,22,validation
+mobile_data,Excuse me,23,validation
+mobile_data,Excuse me,24,test
+mobile_data,Excuse me,25,test
+mobile_data,Excuse me,26,test
+mobile_data,Excuse me,27,test
+mobile_data,Excuse me,28,test
+mobile_data,Excuse me,29,test
+mobile_data,Excuse me,3,train
+mobile_data,Excuse me,30,test
+mobile_data,Excuse me,31,test
+mobile_data,Excuse me,32,test
+mobile_data,Excuse me,33,test
+mobile_data,Excuse me,34,test
+mobile_data,Excuse me,35,test
+mobile_data,Excuse me,36,test
+mobile_data,Excuse me,37,test
+mobile_data,Excuse me,38,test
+mobile_data,Excuse me,39,test
+mobile_data,Excuse me,4,train
+mobile_data,Excuse me,40,test
+mobile_data,Excuse me,41,test
+mobile_data,Excuse me,42,test
+mobile_data,Excuse me,43,test
+mobile_data,Excuse me,44,test
+mobile_data,Excuse me,45,test
+mobile_data,Excuse me,46,test
+mobile_data,Excuse me,47,test
+mobile_data,Excuse me,48,test
+mobile_data,Excuse me,49,test
+mobile_data,Excuse me,5,train
+mobile_data,Excuse me,6,train
+mobile_data,Excuse me,7,train
+mobile_data,Excuse me,8,train
+mobile_data,Excuse me,9,train
+mobile_data,Garden,0,train
+mobile_data,Garden,1,train
+mobile_data,Garden,10,train
+mobile_data,Garden,11,train
+mobile_data,Garden,12,train
+mobile_data,Garden,13,train
+mobile_data,Garden,14,train
+mobile_data,Garden,15,train
+mobile_data,Garden,16,train
+mobile_data,Garden,17,train
+mobile_data,Garden,18,train
+mobile_data,Garden,19,train
+mobile_data,Garden,2,train
+mobile_data,Garden,20,validation
+mobile_data,Garden,21,validation
+mobile_data,Garden,22,validation
+mobile_data,Garden,23,validation
+mobile_data,Garden,24,test
+mobile_data,Garden,25,test
+mobile_data,Garden,26,test
+mobile_data,Garden,27,test
+mobile_data,Garden,28,test
+mobile_data,Garden,29,test
+mobile_data,Garden,3,train
+mobile_data,Garden,30,test
+mobile_data,Garden,4,train
+mobile_data,Garden,5,train
+mobile_data,Garden,6,train
+mobile_data,Garden,7,train
+mobile_data,Garden,8,train
+mobile_data,Garden,9,train
+mobile_data,Goodbye,0,train
+mobile_data,Goodbye,1,train
+mobile_data,Goodbye,10,train
+mobile_data,Goodbye,11,train
+mobile_data,Goodbye,12,train
+mobile_data,Goodbye,13,train
+mobile_data,Goodbye,14,train
+mobile_data,Goodbye,15,train
+mobile_data,Goodbye,17,train
+mobile_data,Goodbye,18,train
+mobile_data,Goodbye,19,train
+mobile_data,Goodbye,2,train
+mobile_data,Goodbye,20,validation
+mobile_data,Goodbye,21,validation
+mobile_data,Goodbye,22,validation
+mobile_data,Goodbye,23,validation
+mobile_data,Goodbye,24,test
+mobile_data,Goodbye,25,test
+mobile_data,Goodbye,26,test
+mobile_data,Goodbye,27,test
+mobile_data,Goodbye,28,test
+mobile_data,Goodbye,29,test
+mobile_data,Goodbye,3,train
+mobile_data,Goodbye,30,test
+mobile_data,Goodbye,31,test
+mobile_data,Goodbye,32,test
+mobile_data,Goodbye,33,test
+mobile_data,Goodbye,34,test
+mobile_data,Goodbye,35,test
+mobile_data,Goodbye,36,test
+mobile_data,Goodbye,37,test
+mobile_data,Goodbye,38,test
+mobile_data,Goodbye,39,test
+mobile_data,Goodbye,4,train
+mobile_data,Goodbye,40,test
+mobile_data,Goodbye,41,test
+mobile_data,Goodbye,42,test
+mobile_data,Goodbye,43,test
+mobile_data,Goodbye,44,test
+mobile_data,Goodbye,45,test
+mobile_data,Goodbye,46,test
+mobile_data,Goodbye,47,test
+mobile_data,Goodbye,48,test
+mobile_data,Goodbye,49,test
+mobile_data,Goodbye,5,train
+mobile_data,Goodbye,50,test
+mobile_data,Goodbye,6,train
+mobile_data,Goodbye,7,train
+mobile_data,Goodbye,8,train
+mobile_data,Goodbye,9,train
+mobile_data,Good morning,0,train
+mobile_data,Good morning,1,train
+mobile_data,Good morning,10,train
+mobile_data,Good morning,11,train
+mobile_data,Good morning,12,train
+mobile_data,Good morning,13,train
+mobile_data,Good morning,14,train
+mobile_data,Good morning,15,train
+mobile_data,Good morning,16,train
+mobile_data,Good morning,17,train
+mobile_data,Good morning,18,train
+mobile_data,Good morning,19,train
+mobile_data,Good morning,2,train
+mobile_data,Good morning,20,validation
+mobile_data,Good morning,21,validation
+mobile_data,Good morning,22,validation
+mobile_data,Good morning,23,validation
+mobile_data,Good morning,24,test
+mobile_data,Good morning,26,test
+mobile_data,Good morning,27,test
+mobile_data,Good morning,28,test
+mobile_data,Good morning,29,test
+mobile_data,Good morning,3,train
+mobile_data,Good morning,30,test
+mobile_data,Good morning,4,train
+mobile_data,Good morning,5,train
+mobile_data,Good morning,6,train
+mobile_data,Good morning,7,train
+mobile_data,Good morning,8,train
+mobile_data,Good morning,9,train
+mobile_data,Have a good day,0,train
+mobile_data,Have a good day,1,train
+mobile_data,Have a good day,10,train
+mobile_data,Have a good day,11,train
+mobile_data,Have a good day,12,train
+mobile_data,Have a good day,13,train
+mobile_data,Have a good day,14,train
+mobile_data,Have a good day,15,train
+mobile_data,Have a good day,17,train
+mobile_data,Have a good day,18,train
+mobile_data,Have a good day,19,train
+mobile_data,Have a good day,2,train
+mobile_data,Have a good day,20,validation
+mobile_data,Have a good day,21,validation
+mobile_data,Have a good day,22,validation
+mobile_data,Have a good day,23,validation
+mobile_data,Have a good day,24,test
+mobile_data,Have a good day,25,test
+mobile_data,Have a good day,26,test
+mobile_data,Have a good day,27,test
+mobile_data,Have a good day,28,test
+mobile_data,Have a good day,29,test
+mobile_data,Have a good day,3,train
+mobile_data,Have a good day,30,test
+mobile_data,Have a good day,31,test
+mobile_data,Have a good day,4,train
+mobile_data,Have a good day,5,train
+mobile_data,Have a good day,6,train
+mobile_data,Have a good day,7,train
+mobile_data,Have a good day,8,train
+mobile_data,Have a good day,9,train
+mobile_data,Hello,0,train
+mobile_data,Hello,1,train
+mobile_data,Hello,10,train
+mobile_data,Hello,11,train
+mobile_data,Hello,12,train
+mobile_data,Hello,13,train
+mobile_data,Hello,14,train
+mobile_data,Hello,15,train
+mobile_data,Hello,16,train
+mobile_data,Hello,17,train
+mobile_data,Hello,18,train
+mobile_data,Hello,19,train
+mobile_data,Hello,2,train
+mobile_data,Hello,20,validation
+mobile_data,Hello,21,validation
+mobile_data,Hello,22,validation
+mobile_data,Hello,23,validation
+mobile_data,Hello,24,test
+mobile_data,Hello,25,test
+mobile_data,Hello,26,test
+mobile_data,Hello,27,test
+mobile_data,Hello,28,test
+mobile_data,Hello,29,test
+mobile_data,Hello,3,train
+mobile_data,Hello,30,test
+mobile_data,Hello,32,test
+mobile_data,Hello,33,test
+mobile_data,Hello,34,test
+mobile_data,Hello,35,test
+mobile_data,Hello,36,test
+mobile_data,Hello,37,test
+mobile_data,Hello,38,test
+mobile_data,Hello,39,test
+mobile_data,Hello,4,train
+mobile_data,Hello,40,test
+mobile_data,Hello,41,test
+mobile_data,Hello,42,test
+mobile_data,Hello,43,test
+mobile_data,Hello,44,test
+mobile_data,Hello,45,test
+mobile_data,Hello,46,test
+mobile_data,Hello,48,test
+mobile_data,Hello,49,test
+mobile_data,Hello,5,train
+mobile_data,Hello,50,test
+mobile_data,Hello,6,train
+mobile_data,Hello,7,train
+mobile_data,Hello,8,train
+mobile_data,Hello,9,train
+mobile_data,I have a complaint,0,train
+mobile_data,I have a complaint,1,train
+mobile_data,I have a complaint,10,train
+mobile_data,I have a complaint,11,train
+mobile_data,I have a complaint,12,train
+mobile_data,I have a complaint,13,train
+mobile_data,I have a complaint,14,train
+mobile_data,I have a complaint,15,train
+mobile_data,I have a complaint,16,train
+mobile_data,I have a complaint,17,train
+mobile_data,I have a complaint,18,train
+mobile_data,I have a complaint,19,train
+mobile_data,I have a complaint,2,train
+mobile_data,I have a complaint,20,validation
+mobile_data,I have a complaint,21,validation
+mobile_data,I have a complaint,22,validation
+mobile_data,I have a complaint,23,validation
+mobile_data,I have a complaint,24,test
+mobile_data,I have a complaint,25,test
+mobile_data,I have a complaint,26,test
+mobile_data,I have a complaint,27,test
+mobile_data,I have a complaint,28,test
+mobile_data,I have a complaint,29,test
+mobile_data,I have a complaint,3,train
+mobile_data,I have a complaint,30,test
+mobile_data,I have a complaint,31,test
+mobile_data,I have a complaint,32,test
+mobile_data,I have a complaint,4,train
+mobile_data,I have a complaint,5,train
+mobile_data,I have a complaint,6,train
+mobile_data,I have a complaint,7,train
+mobile_data,I have a complaint,8,train
+mobile_data,I have a complaint,9,train
+mobile_data,Mine,0,train
+mobile_data,Mine,1,train
+mobile_data,Mine,10,train
+mobile_data,Mine,11,train
+mobile_data,Mine,12,train
+mobile_data,Mine,13,train
+mobile_data,Mine,14,train
+mobile_data,Mine,17,train
+mobile_data,Mine,18,train
+mobile_data,Mine,19,train
+mobile_data,Mine,2,train
+mobile_data,Mine,20,validation
+mobile_data,Mine,21,validation
+mobile_data,Mine,22,validation
+mobile_data,Mine,23,validation
+mobile_data,Mine,24,test
+mobile_data,Mine,25,test
+mobile_data,Mine,26,test
+mobile_data,Mine,27,test
+mobile_data,Mine,28,test
+mobile_data,Mine,29,test
+mobile_data,Mine,3,train
+mobile_data,Mine,30,test
+mobile_data,Mine,4,train
+mobile_data,Mine,5,train
+mobile_data,Mine,6,train
+mobile_data,Mine,7,train
+mobile_data,Mine,8,train
+mobile_data,Mine,9,train
+mobile_data,Mobile phone,0,train
+mobile_data,Mobile phone,1,train
+mobile_data,Mobile phone,10,train
+mobile_data,Mobile phone,11,train
+mobile_data,Mobile phone,12,train
+mobile_data,Mobile phone,13,train
+mobile_data,Mobile phone,14,train
+mobile_data,Mobile phone,15,train
+mobile_data,Mobile phone,16,train
+mobile_data,Mobile phone,17,train
+mobile_data,Mobile phone,18,train
+mobile_data,Mobile phone,19,train
+mobile_data,Mobile phone,2,train
+mobile_data,Mobile phone,20,validation
+mobile_data,Mobile phone,21,validation
+mobile_data,Mobile phone,22,validation
+mobile_data,Mobile phone,23,validation
+mobile_data,Mobile phone,24,test
+mobile_data,Mobile phone,25,test
+mobile_data,Mobile phone,26,test
+mobile_data,Mobile phone,27,test
+mobile_data,Mobile phone,28,test
+mobile_data,Mobile phone,29,test
+mobile_data,Mobile phone,3,train
+mobile_data,Mobile phone,30,test
+mobile_data,Mobile phone,31,test
+mobile_data,Mobile phone,4,train
+mobile_data,Mobile phone,5,train
+mobile_data,Mobile phone,6,train
+mobile_data,Mobile phone,7,train
+mobile_data,Mobile phone,8,train
+mobile_data,Mobile phone,9,train
+mobile_data,Shampoo,0,train
+mobile_data,Shampoo,1,train
+mobile_data,Shampoo,10,train
+mobile_data,Shampoo,11,train
+mobile_data,Shampoo,12,train
+mobile_data,Shampoo,13,train
+mobile_data,Shampoo,14,train
+mobile_data,Shampoo,15,train
+mobile_data,Shampoo,16,train
+mobile_data,Shampoo,17,train
+mobile_data,Shampoo,18,train
+mobile_data,Shampoo,19,train
+mobile_data,Shampoo,2,train
+mobile_data,Shampoo,20,validation
+mobile_data,Shampoo,21,validation
+mobile_data,Shampoo,22,validation
+mobile_data,Shampoo,23,validation
+mobile_data,Shampoo,24,test
+mobile_data,Shampoo,25,test
+mobile_data,Shampoo,26,test
+mobile_data,Shampoo,27,test
+mobile_data,Shampoo,28,test
+mobile_data,Shampoo,29,test
+mobile_data,Shampoo,3,train
+mobile_data,Shampoo,30,test
+mobile_data,Shampoo,31,test
+mobile_data,Shampoo,4,train
+mobile_data,Shampoo,5,train
+mobile_data,Shampoo,6,train
+mobile_data,Shampoo,7,train
+mobile_data,Shampoo,8,train
+mobile_data,Shampoo,9,train
+mobile_data,Shower,0,train
+mobile_data,Shower,1,train
+mobile_data,Shower,10,train
+mobile_data,Shower,11,train
+mobile_data,Shower,12,train
+mobile_data,Shower,13,train
+mobile_data,Shower,14,train
+mobile_data,Shower,15,train
+mobile_data,Shower,16,train
+mobile_data,Shower,17,train
+mobile_data,Shower,18,train
+mobile_data,Shower,19,train
+mobile_data,Shower,2,train
+mobile_data,Shower,20,validation
+mobile_data,Shower,21,validation
+mobile_data,Shower,22,validation
+mobile_data,Shower,23,validation
+mobile_data,Shower,24,test
+mobile_data,Shower,25,test
+mobile_data,Shower,26,test
+mobile_data,Shower,27,test
+mobile_data,Shower,28,test
+mobile_data,Shower,29,test
+mobile_data,Shower,3,train
+mobile_data,Shower,30,test
+mobile_data,Shower,4,train
+mobile_data,Shower,5,train
+mobile_data,Shower,6,train
+mobile_data,Shower,7,train
+mobile_data,Shower,8,train
+mobile_data,Shower,9,train
+mobile_data,Thank you,0,train
+mobile_data,Thank you,1,train
+mobile_data,Thank you,10,train
+mobile_data,Thank you,11,train
+mobile_data,Thank you,12,train
+mobile_data,Thank you,13,train
+mobile_data,Thank you,14,train
+mobile_data,Thank you,15,train
+mobile_data,Thank you,16,train
+mobile_data,Thank you,17,train
+mobile_data,Thank you,18,train
+mobile_data,Thank you,19,train
+mobile_data,Thank you,2,train
+mobile_data,Thank you,20,validation
+mobile_data,Thank you,21,validation
+mobile_data,Thank you,22,validation
+mobile_data,Thank you,23,validation
+mobile_data,Thank you,24,test
+mobile_data,Thank you,25,test
+mobile_data,Thank you,26,test
+mobile_data,Thank you,27,test
+mobile_data,Thank you,28,test
+mobile_data,Thank you,29,test
+mobile_data,Thank you,3,train
+mobile_data,Thank you,30,test
+mobile_data,Thank you,31,test
+mobile_data,Thank you,32,test
+mobile_data,Thank you,33,test
+mobile_data,Thank you,34,test
+mobile_data,Thank you,35,test
+mobile_data,Thank you,36,test
+mobile_data,Thank you,37,test
+mobile_data,Thank you,38,test
+mobile_data,Thank you,39,test
+mobile_data,Thank you,4,train
+mobile_data,Thank you,40,test
+mobile_data,Thank you,41,test
+mobile_data,Thank you,42,test
+mobile_data,Thank you,43,test
+mobile_data,Thank you,44,test
+mobile_data,Thank you,45,test
+mobile_data,Thank you,46,test
+mobile_data,Thank you,47,test
+mobile_data,Thank you,48,test
+mobile_data,Thank you,49,test
+mobile_data,Thank you,5,train
+mobile_data,Thank you,6,train
+mobile_data,Thank you,8,train
+mobile_data,Thank you,9,train
+mobile_data,Tissue paper,0,train
+mobile_data,Tissue paper,1,train
+mobile_data,Tissue paper,10,train
+mobile_data,Tissue paper,11,train
+mobile_data,Tissue paper,12,train
+mobile_data,Tissue paper,13,train
+mobile_data,Tissue paper,14,train
+mobile_data,Tissue paper,15,train
+mobile_data,Tissue paper,16,train
+mobile_data,Tissue paper,17,train
+mobile_data,Tissue paper,18,train
+mobile_data,Tissue paper,19,train
+mobile_data,Tissue paper,2,train
+mobile_data,Tissue paper,20,validation
+mobile_data,Tissue paper,21,validation
+mobile_data,Tissue paper,22,validation
+mobile_data,Tissue paper,23,validation
+mobile_data,Tissue paper,24,test
+mobile_data,Tissue paper,25,test
+mobile_data,Tissue paper,26,test
+mobile_data,Tissue paper,27,test
+mobile_data,Tissue paper,28,test
+mobile_data,Tissue paper,29,test
+mobile_data,Tissue paper,3,train
+mobile_data,Tissue paper,4,train
+mobile_data,Tissue paper,5,train
+mobile_data,Tissue paper,6,train
+mobile_data,Tissue paper,7,train
+mobile_data,Tissue paper,8,train
+mobile_data,Tissue paper,9,train
+mobile_data,Toothbrush,1,train
+mobile_data,Toothbrush,10,train
+mobile_data,Toothbrush,11,train
+mobile_data,Toothbrush,12,train
+mobile_data,Toothbrush,13,train
+mobile_data,Toothbrush,14,train
+mobile_data,Toothbrush,15,train
+mobile_data,Toothbrush,16,train
+mobile_data,Toothbrush,17,train
+mobile_data,Toothbrush,18,train
+mobile_data,Toothbrush,19,train
+mobile_data,Toothbrush,2,train
+mobile_data,Toothbrush,20,validation
+mobile_data,Toothbrush,21,validation
+mobile_data,Toothbrush,22,validation
+mobile_data,Toothbrush,23,validation
+mobile_data,Toothbrush,24,test
+mobile_data,Toothbrush,25,test
+mobile_data,Toothbrush,26,test
+mobile_data,Toothbrush,27,test
+mobile_data,Toothbrush,28,test
+mobile_data,Toothbrush,29,test
+mobile_data,Toothbrush,3,train
+mobile_data,Toothbrush,30,test
+mobile_data,Toothbrush,4,train
+mobile_data,Toothbrush,5,train
+mobile_data,Toothbrush,6,train
+mobile_data,Toothbrush,7,train
+mobile_data,Toothbrush,8,train
+mobile_data,Toothbrush,9,train
+mobile_data,Toothpaste,0,train
+mobile_data,Toothpaste,1,train
+mobile_data,Toothpaste,10,train
+mobile_data,Toothpaste,11,train
+mobile_data,Toothpaste,12,train
+mobile_data,Toothpaste,13,train
+mobile_data,Toothpaste,14,train
+mobile_data,Toothpaste,15,train
+mobile_data,Toothpaste,16,train
+mobile_data,Toothpaste,17,train
+mobile_data,Toothpaste,18,train
+mobile_data,Toothpaste,19,train
+mobile_data,Toothpaste,2,train
+mobile_data,Toothpaste,20,validation
+mobile_data,Toothpaste,21,validation
+mobile_data,Toothpaste,22,validation
+mobile_data,Toothpaste,23,validation
+mobile_data,Toothpaste,24,test
+mobile_data,Toothpaste,25,test
+mobile_data,Toothpaste,26,test
+mobile_data,Toothpaste,27,test
+mobile_data,Toothpaste,28,test
+mobile_data,Toothpaste,29,test
+mobile_data,Toothpaste,3,train
+mobile_data,Toothpaste,30,test
+mobile_data,Toothpaste,31,test
+mobile_data,Toothpaste,4,train
+mobile_data,Toothpaste,5,train
+mobile_data,Toothpaste,6,train
+mobile_data,Toothpaste,7,train
+mobile_data,Toothpaste,8,train
+mobile_data,Toothpaste,9,train
+mobile_data,Umbrella,0,train
+mobile_data,Umbrella,1,train
+mobile_data,Umbrella,10,train
+mobile_data,Umbrella,11,train
+mobile_data,Umbrella,12,train
+mobile_data,Umbrella,13,train
+mobile_data,Umbrella,14,train
+mobile_data,Umbrella,15,train
+mobile_data,Umbrella,16,train
+mobile_data,Umbrella,17,train
+mobile_data,Umbrella,18,train
+mobile_data,Umbrella,19,train
+mobile_data,Umbrella,2,train
+mobile_data,Umbrella,20,validation
+mobile_data,Umbrella,21,validation
+mobile_data,Umbrella,22,validation
+mobile_data,Umbrella,23,validation
+mobile_data,Umbrella,24,test
+mobile_data,Umbrella,25,test
+mobile_data,Umbrella,26,test
+mobile_data,Umbrella,27,test
+mobile_data,Umbrella,28,test
+mobile_data,Umbrella,29,test
+mobile_data,Umbrella,3,train
+mobile_data,Umbrella,4,train
+mobile_data,Umbrella,5,train
+mobile_data,Umbrella,6,train
+mobile_data,Umbrella,7,train
+mobile_data,Umbrella,8,train
+mobile_data,Umbrella,9,train
+mobile_data,Water,0,train
+mobile_data,Water,1,train
+mobile_data,Water,10,train
+mobile_data,Water,11,train
+mobile_data,Water,12,train
+mobile_data,Water,13,train
+mobile_data,Water,14,train
+mobile_data,Water,15,train
+mobile_data,Water,16,train
+mobile_data,Water,17,train
+mobile_data,Water,18,train
+mobile_data,Water,19,train
+mobile_data,Water,2,train
+mobile_data,Water,20,validation
+mobile_data,Water,21,validation
+mobile_data,Water,22,validation
+mobile_data,Water,23,validation
+mobile_data,Water,24,test
+mobile_data,Water,25,test
+mobile_data,Water,26,test
+mobile_data,Water,27,test
+mobile_data,Water,28,test
+mobile_data,Water,29,test
+mobile_data,Water,3,train
+mobile_data,Water,30,test
+mobile_data,Water,31,test
+mobile_data,Water,32,test
+mobile_data,Water,33,test
+mobile_data,Water,34,test
+mobile_data,Water,35,test
+mobile_data,Water,36,test
+mobile_data,Water,37,test
+mobile_data,Water,38,test
+mobile_data,Water,39,test
+mobile_data,Water,4,train
+mobile_data,Water,40,test
+mobile_data,Water,41,test
+mobile_data,Water,42,test
+mobile_data,Water,43,test
+mobile_data,Water,44,test
+mobile_data,Water,45,test
+mobile_data,Water,46,test
+mobile_data,Water,47,test
+mobile_data,Water,48,test
+mobile_data,Water,49,test
+mobile_data,Water,5,train
+mobile_data,Water,6,train
+mobile_data,Water,7,train
+mobile_data,Water,8,train
+mobile_data,Water,9,train
+mobile_data,We,0,train
+mobile_data,We,1,train
+mobile_data,We,10,train
+mobile_data,We,11,train
+mobile_data,We,12,train
+mobile_data,We,13,train
+mobile_data,We,14,train
+mobile_data,We,16,train
+mobile_data,We,17,train
+mobile_data,We,18,train
+mobile_data,We,19,train
+mobile_data,We,20,validation
+mobile_data,We,21,validation
+mobile_data,We,23,validation
+mobile_data,We,24,test
+mobile_data,We,25,test
+mobile_data,We,26,test
+mobile_data,We,27,test
+mobile_data,We,28,test
+mobile_data,We,29,test
+mobile_data,We,3,train
+mobile_data,We,30,test
+mobile_data,We,31,test
+mobile_data,We,4,train
+mobile_data,We,5,train
+mobile_data,We,6,train
+mobile_data,We,7,train
+mobile_data,We,9,train
+mobile_data,Well done,0,train
+mobile_data,Well done,1,train
+mobile_data,Well done,10,train
+mobile_data,Well done,11,train
+mobile_data,Well done,12,train
+mobile_data,Well done,13,train
+mobile_data,Well done,14,train
+mobile_data,Well done,15,train
+mobile_data,Well done,16,train
+mobile_data,Well done,17,train
+mobile_data,Well done,18,train
+mobile_data,Well done,19,train
+mobile_data,Well done,2,train
+mobile_data,Well done,20,validation
+mobile_data,Well done,21,validation
+mobile_data,Well done,22,validation
+mobile_data,Well done,23,validation
+mobile_data,Well done,24,test
+mobile_data,Well done,25,test
+mobile_data,Well done,26,test
+mobile_data,Well done,27,test
+mobile_data,Well done,28,test
+mobile_data,Well done,29,test
+mobile_data,Well done,3,train
+mobile_data,Well done,30,test
+mobile_data,Well done,31,test
+mobile_data,Well done,4,train
+mobile_data,Well done,5,train
+mobile_data,Well done,6,train
+mobile_data,Well done,7,train
+mobile_data,Well done,8,train
+mobile_data,Well done,9,train
+webcam_data,Absolutely,0,train
+webcam_data,Absolutely,10,test
+webcam_data,Absolutely,11,test
+webcam_data,Absolutely,12,test
+webcam_data,Absolutely,13,test
+webcam_data,Absolutely,14,test
+webcam_data,Absolutely,15,test
+webcam_data,Absolutely,16,test
+webcam_data,Absolutely,17,test
+webcam_data,Absolutely,18,test
+webcam_data,Absolutely,19,test
+webcam_data,Absolutely,2,train
+webcam_data,Absolutely,3,train
+webcam_data,Absolutely,4,train
+webcam_data,Absolutely,6,train
+webcam_data,Absolutely,7,train
+webcam_data,Absolutely,8,validation
+webcam_data,Absolutely,9,validation
+webcam_data,All,0,train
+webcam_data,All,1,train
+webcam_data,All,10,test
+webcam_data,All,11,test
+webcam_data,All,12,test
+webcam_data,All,13,test
+webcam_data,All,15,test
+webcam_data,All,16,test
+webcam_data,All,17,test
+webcam_data,All,18,test
+webcam_data,All,19,test
+webcam_data,All,2,train
+webcam_data,All,3,train
+webcam_data,All,4,train
+webcam_data,All,5,train
+webcam_data,All,6,train
+webcam_data,All,7,train
+webcam_data,All,8,validation
+webcam_data,All,9,validation
+webcam_data,ATM,0,train
+webcam_data,ATM,1,train
+webcam_data,ATM,10,test
+webcam_data,ATM,11,test
+webcam_data,ATM,12,test
+webcam_data,ATM,13,test
+webcam_data,ATM,14,test
+webcam_data,ATM,15,test
+webcam_data,ATM,16,test
+webcam_data,ATM,17,test
+webcam_data,ATM,18,test
+webcam_data,ATM,19,test
+webcam_data,ATM,2,train
+webcam_data,ATM,3,train
+webcam_data,ATM,4,train
+webcam_data,ATM,5,train
+webcam_data,ATM,6,train
+webcam_data,ATM,7,train
+webcam_data,ATM,8,validation
+webcam_data,ATM,9,validation
+webcam_data,Bed,0,train
+webcam_data,Bed,1,train
+webcam_data,Bed,10,test
+webcam_data,Bed,11,test
+webcam_data,Bed,12,test
+webcam_data,Bed,13,test
+webcam_data,Bed,14,test
+webcam_data,Bed,15,test
+webcam_data,Bed,16,test
+webcam_data,Bed,17,test
+webcam_data,Bed,18,test
+webcam_data,Bed,19,test
+webcam_data,Bed,2,train
+webcam_data,Bed,3,train
+webcam_data,Bed,4,train
+webcam_data,Bed,5,train
+webcam_data,Bed,6,train
+webcam_data,Bed,7,train
+webcam_data,Bed,8,validation
+webcam_data,Bed,9,validation
+webcam_data,Bicycle,0,train
+webcam_data,Bicycle,1,train
+webcam_data,Bicycle,10,test
+webcam_data,Bicycle,11,test
+webcam_data,Bicycle,12,test
+webcam_data,Bicycle,13,test
+webcam_data,Bicycle,14,test
+webcam_data,Bicycle,15,test
+webcam_data,Bicycle,16,test
+webcam_data,Bicycle,17,test
+webcam_data,Bicycle,18,test
+webcam_data,Bicycle,19,test
+webcam_data,Bicycle,2,train
+webcam_data,Bicycle,3,train
+webcam_data,Bicycle,4,train
+webcam_data,Bicycle,5,train
+webcam_data,Bicycle,6,train
+webcam_data,Bicycle,7,train
+webcam_data,Bicycle,8,validation
+webcam_data,Bicycle,9,validation
+webcam_data,Both,0,train
+webcam_data,Both,1,train
+webcam_data,Both,10,test
+webcam_data,Both,11,test
+webcam_data,Both,12,test
+webcam_data,Both,13,test
+webcam_data,Both,14,test
+webcam_data,Both,15,test
+webcam_data,Both,16,test
+webcam_data,Both,17,test
+webcam_data,Both,18,test
+webcam_data,Both,19,test
+webcam_data,Both,2,train
+webcam_data,Both,3,train
+webcam_data,Both,4,train
+webcam_data,Both,5,train
+webcam_data,Both,6,train
+webcam_data,Both,7,train
+webcam_data,Both,8,validation
+webcam_data,Both,9,validation
+webcam_data,Bring,0,train
+webcam_data,Bring,1,train
+webcam_data,Bring,10,test
+webcam_data,Bring,11,test
+webcam_data,Bring,12,test
+webcam_data,Bring,13,test
+webcam_data,Bring,14,test
+webcam_data,Bring,15,test
+webcam_data,Bring,16,test
+webcam_data,Bring,17,test
+webcam_data,Bring,18,test
+webcam_data,Bring,19,test
+webcam_data,Bring,2,train
+webcam_data,Bring,3,train
+webcam_data,Bring,4,train
+webcam_data,Bring,5,train
+webcam_data,Bring,6,train
+webcam_data,Bring,7,train
+webcam_data,Bring,8,validation
+webcam_data,Bring,9,validation
+webcam_data,Don't touch,0,train
+webcam_data,Don't touch,1,train
+webcam_data,Don't touch,10,test
+webcam_data,Don't touch,11,test
+webcam_data,Don't touch,12,test
+webcam_data,Don't touch,13,test
+webcam_data,Don't touch,14,test
+webcam_data,Don't touch,15,test
+webcam_data,Don't touch,16,test
+webcam_data,Don't touch,17,test
+webcam_data,Don't touch,18,test
+webcam_data,Don't touch,19,test
+webcam_data,Don't touch,2,train
+webcam_data,Don't touch,3,train
+webcam_data,Don't touch,4,train
+webcam_data,Don't touch,5,train
+webcam_data,Don't touch,6,train
+webcam_data,Don't touch,7,train
+webcam_data,Don't touch,8,validation
+webcam_data,Don't touch,9,validation
+webcam_data,Door,0,train
+webcam_data,Door,1,train
+webcam_data,Door,10,test
+webcam_data,Door,11,test
+webcam_data,Door,12,test
+webcam_data,Door,13,test
+webcam_data,Door,14,test
+webcam_data,Door,15,test
+webcam_data,Door,16,test
+webcam_data,Door,17,test
+webcam_data,Door,18,test
+webcam_data,Door,19,test
+webcam_data,Door,2,train
+webcam_data,Door,3,train
+webcam_data,Door,4,train
+webcam_data,Door,5,train
+webcam_data,Door,6,train
+webcam_data,Door,7,train
+webcam_data,Door,8,validation
+webcam_data,Door,9,validation
+webcam_data,Excuse me,0,train
+webcam_data,Excuse me,1,train
+webcam_data,Excuse me,10,test
+webcam_data,Excuse me,11,test
+webcam_data,Excuse me,12,test
+webcam_data,Excuse me,13,test
+webcam_data,Excuse me,14,test
+webcam_data,Excuse me,15,test
+webcam_data,Excuse me,16,test
+webcam_data,Excuse me,17,test
+webcam_data,Excuse me,18,test
+webcam_data,Excuse me,19,test
+webcam_data,Excuse me,2,train
+webcam_data,Excuse me,3,train
+webcam_data,Excuse me,4,train
+webcam_data,Excuse me,5,train
+webcam_data,Excuse me,6,train
+webcam_data,Excuse me,7,train
+webcam_data,Excuse me,8,validation
+webcam_data,Excuse me,9,validation
+webcam_data,Garden,0,train
+webcam_data,Garden,1,train
+webcam_data,Garden,10,test
+webcam_data,Garden,11,test
+webcam_data,Garden,12,test
+webcam_data,Garden,13,test
+webcam_data,Garden,14,test
+webcam_data,Garden,15,test
+webcam_data,Garden,16,test
+webcam_data,Garden,17,test
+webcam_data,Garden,18,test
+webcam_data,Garden,19,test
+webcam_data,Garden,2,train
+webcam_data,Garden,3,train
+webcam_data,Garden,4,train
+webcam_data,Garden,5,train
+webcam_data,Garden,6,train
+webcam_data,Garden,7,train
+webcam_data,Garden,8,validation
+webcam_data,Garden,9,validation
+webcam_data,Goodbye,0,train
+webcam_data,Goodbye,1,train
+webcam_data,Goodbye,10,test
+webcam_data,Goodbye,11,test
+webcam_data,Goodbye,12,test
+webcam_data,Goodbye,13,test
+webcam_data,Goodbye,14,test
+webcam_data,Goodbye,15,test
+webcam_data,Goodbye,16,test
+webcam_data,Goodbye,17,test
+webcam_data,Goodbye,18,test
+webcam_data,Goodbye,19,test
+webcam_data,Goodbye,2,train
+webcam_data,Goodbye,3,train
+webcam_data,Goodbye,4,train
+webcam_data,Goodbye,5,train
+webcam_data,Goodbye,6,train
+webcam_data,Goodbye,7,train
+webcam_data,Goodbye,9,validation
+webcam_data,Good morning,0,train
+webcam_data,Good morning,1,train
+webcam_data,Good morning,10,test
+webcam_data,Good morning,11,test
+webcam_data,Good morning,12,test
+webcam_data,Good morning,13,test
+webcam_data,Good morning,14,test
+webcam_data,Good morning,15,test
+webcam_data,Good morning,16,test
+webcam_data,Good morning,17,test
+webcam_data,Good morning,18,test
+webcam_data,Good morning,19,test
+webcam_data,Good morning,2,train
+webcam_data,Good morning,3,train
+webcam_data,Good morning,4,train
+webcam_data,Good morning,5,train
+webcam_data,Good morning,6,train
+webcam_data,Good morning,7,train
+webcam_data,Good morning,8,validation
+webcam_data,Good morning,9,validation
+webcam_data,Have a good day,0,train
+webcam_data,Have a good day,1,train
+webcam_data,Have a good day,10,test
+webcam_data,Have a good day,11,test
+webcam_data,Have a good day,12,test
+webcam_data,Have a good day,13,test
+webcam_data,Have a good day,14,test
+webcam_data,Have a good day,15,test
+webcam_data,Have a good day,16,test
+webcam_data,Have a good day,17,test
+webcam_data,Have a good day,18,test
+webcam_data,Have a good day,19,test
+webcam_data,Have a good day,2,train
+webcam_data,Have a good day,3,train
+webcam_data,Have a good day,4,train
+webcam_data,Have a good day,5,train
+webcam_data,Have a good day,6,train
+webcam_data,Have a good day,7,train
+webcam_data,Have a good day,8,validation
+webcam_data,Have a good day,9,validation
+webcam_data,Hello,0,train
+webcam_data,Hello,1,train
+webcam_data,Hello,10,test
+webcam_data,Hello,11,test
+webcam_data,Hello,12,test
+webcam_data,Hello,13,test
+webcam_data,Hello,14,test
+webcam_data,Hello,15,test
+webcam_data,Hello,16,test
+webcam_data,Hello,17,test
+webcam_data,Hello,18,test
+webcam_data,Hello,19,test
+webcam_data,Hello,2,train
+webcam_data,Hello,3,train
+webcam_data,Hello,4,train
+webcam_data,Hello,5,train
+webcam_data,Hello,6,train
+webcam_data,Hello,7,train
+webcam_data,Hello,8,validation
+webcam_data,Hello,9,validation
+webcam_data,I have a complaint,0,train
+webcam_data,I have a complaint,1,train
+webcam_data,I have a complaint,10,test
+webcam_data,I have a complaint,11,test
+webcam_data,I have a complaint,12,test
+webcam_data,I have a complaint,13,test
+webcam_data,I have a complaint,14,test
+webcam_data,I have a complaint,15,test
+webcam_data,I have a complaint,16,test
+webcam_data,I have a complaint,17,test
+webcam_data,I have a complaint,18,test
+webcam_data,I have a complaint,19,test
+webcam_data,I have a complaint,2,train
+webcam_data,I have a complaint,4,train
+webcam_data,I have a complaint,5,train
+webcam_data,I have a complaint,6,train
+webcam_data,I have a complaint,7,train
+webcam_data,I have a complaint,8,validation
+webcam_data,I have a complaint,9,validation
+webcam_data,Mine,0,train
+webcam_data,Mine,1,train
+webcam_data,Mine,10,test
+webcam_data,Mine,11,test
+webcam_data,Mine,12,test
+webcam_data,Mine,13,test
+webcam_data,Mine,14,test
+webcam_data,Mine,15,test
+webcam_data,Mine,16,test
+webcam_data,Mine,17,test
+webcam_data,Mine,18,test
+webcam_data,Mine,19,test
+webcam_data,Mine,2,train
+webcam_data,Mine,3,train
+webcam_data,Mine,4,train
+webcam_data,Mine,5,train
+webcam_data,Mine,6,train
+webcam_data,Mine,7,train
+webcam_data,Mine,8,validation
+webcam_data,Mine,9,validation
+webcam_data,Mobile phone,0,train
+webcam_data,Mobile phone,1,train
+webcam_data,Mobile phone,10,test
+webcam_data,Mobile phone,11,test
+webcam_data,Mobile phone,12,test
+webcam_data,Mobile phone,13,test
+webcam_data,Mobile phone,14,test
+webcam_data,Mobile phone,15,test
+webcam_data,Mobile phone,16,test
+webcam_data,Mobile phone,17,test
+webcam_data,Mobile phone,18,test
+webcam_data,Mobile phone,19,test
+webcam_data,Mobile phone,2,train
+webcam_data,Mobile phone,3,train
+webcam_data,Mobile phone,4,train
+webcam_data,Mobile phone,5,train
+webcam_data,Mobile phone,6,train
+webcam_data,Mobile phone,7,train
+webcam_data,Mobile phone,8,validation
+webcam_data,Mobile phone,9,validation
+webcam_data,Shampoo,0,train
+webcam_data,Shampoo,1,train
+webcam_data,Shampoo,10,test
+webcam_data,Shampoo,11,test
+webcam_data,Shampoo,12,test
+webcam_data,Shampoo,13,test
+webcam_data,Shampoo,14,test
+webcam_data,Shampoo,15,test
+webcam_data,Shampoo,16,test
+webcam_data,Shampoo,17,test
+webcam_data,Shampoo,18,test
+webcam_data,Shampoo,19,test
+webcam_data,Shampoo,2,train
+webcam_data,Shampoo,3,train
+webcam_data,Shampoo,4,train
+webcam_data,Shampoo,5,train
+webcam_data,Shampoo,6,train
+webcam_data,Shampoo,7,train
+webcam_data,Shampoo,8,validation
+webcam_data,Shampoo,9,validation
+webcam_data,Shower,0,train
+webcam_data,Shower,1,train
+webcam_data,Shower,10,test
+webcam_data,Shower,11,test
+webcam_data,Shower,12,test
+webcam_data,Shower,13,test
+webcam_data,Shower,14,test
+webcam_data,Shower,15,test
+webcam_data,Shower,16,test
+webcam_data,Shower,17,test
+webcam_data,Shower,18,test
+webcam_data,Shower,19,test
+webcam_data,Shower,2,train
+webcam_data,Shower,3,train
+webcam_data,Shower,4,train
+webcam_data,Shower,5,train
+webcam_data,Shower,6,train
+webcam_data,Shower,7,train
+webcam_data,Shower,8,validation
+webcam_data,Shower,9,validation
+webcam_data,Thank you,0,train
+webcam_data,Thank you,1,train
+webcam_data,Thank you,10,test
+webcam_data,Thank you,11,test
+webcam_data,Thank you,12,test
+webcam_data,Thank you,13,test
+webcam_data,Thank you,14,test
+webcam_data,Thank you,15,test
+webcam_data,Thank you,16,test
+webcam_data,Thank you,17,test
+webcam_data,Thank you,18,test
+webcam_data,Thank you,19,test
+webcam_data,Thank you,2,train
+webcam_data,Thank you,3,train
+webcam_data,Thank you,4,train
+webcam_data,Thank you,5,train
+webcam_data,Thank you,6,train
+webcam_data,Thank you,7,train
+webcam_data,Thank you,8,validation
+webcam_data,Thank you,9,validation
+webcam_data,Tissue paper,0,train
+webcam_data,Tissue paper,1,train
+webcam_data,Tissue paper,11,test
+webcam_data,Tissue paper,12,test
+webcam_data,Tissue paper,13,test
+webcam_data,Tissue paper,14,test
+webcam_data,Tissue paper,15,test
+webcam_data,Tissue paper,16,test
+webcam_data,Tissue paper,17,test
+webcam_data,Tissue paper,18,test
+webcam_data,Tissue paper,19,test
+webcam_data,Tissue paper,2,train
+webcam_data,Tissue paper,3,train
+webcam_data,Tissue paper,4,train
+webcam_data,Tissue paper,5,train
+webcam_data,Tissue paper,6,train
+webcam_data,Tissue paper,7,train
+webcam_data,Tissue paper,8,validation
+webcam_data,Tissue paper,9,validation
+webcam_data,Toothbrush,0,train
+webcam_data,Toothbrush,1,train
+webcam_data,Toothbrush,10,test
+webcam_data,Toothbrush,11,test
+webcam_data,Toothbrush,12,test
+webcam_data,Toothbrush,13,test
+webcam_data,Toothbrush,14,test
+webcam_data,Toothbrush,15,test
+webcam_data,Toothbrush,16,test
+webcam_data,Toothbrush,17,test
+webcam_data,Toothbrush,18,test
+webcam_data,Toothbrush,19,test
+webcam_data,Toothbrush,2,train
+webcam_data,Toothbrush,3,train
+webcam_data,Toothbrush,4,train
+webcam_data,Toothbrush,5,train
+webcam_data,Toothbrush,6,train
+webcam_data,Toothbrush,7,train
+webcam_data,Toothbrush,8,validation
+webcam_data,Toothbrush,9,validation
+webcam_data,Toothpaste,0,train
+webcam_data,Toothpaste,1,train
+webcam_data,Toothpaste,10,test
+webcam_data,Toothpaste,11,test
+webcam_data,Toothpaste,12,test
+webcam_data,Toothpaste,13,test
+webcam_data,Toothpaste,14,test
+webcam_data,Toothpaste,15,test
+webcam_data,Toothpaste,16,test
+webcam_data,Toothpaste,17,test
+webcam_data,Toothpaste,18,test
+webcam_data,Toothpaste,19,test
+webcam_data,Toothpaste,2,train
+webcam_data,Toothpaste,3,train
+webcam_data,Toothpaste,4,train
+webcam_data,Toothpaste,5,train
+webcam_data,Toothpaste,6,train
+webcam_data,Toothpaste,7,train
+webcam_data,Toothpaste,8,validation
+webcam_data,Toothpaste,9,validation
+webcam_data,Umbrella,0,train
+webcam_data,Umbrella,1,train
+webcam_data,Umbrella,10,test
+webcam_data,Umbrella,11,test
+webcam_data,Umbrella,12,test
+webcam_data,Umbrella,13,test
+webcam_data,Umbrella,14,test
+webcam_data,Umbrella,15,test
+webcam_data,Umbrella,16,test
+webcam_data,Umbrella,17,test
+webcam_data,Umbrella,18,test
+webcam_data,Umbrella,19,test
+webcam_data,Umbrella,2,train
+webcam_data,Umbrella,3,train
+webcam_data,Umbrella,4,train
+webcam_data,Umbrella,5,train
+webcam_data,Umbrella,6,train
+webcam_data,Umbrella,7,train
+webcam_data,Umbrella,8,validation
+webcam_data,Umbrella,9,validation
+webcam_data,Water,0,train
+webcam_data,Water,1,train
+webcam_data,Water,10,test
+webcam_data,Water,11,test
+webcam_data,Water,12,test
+webcam_data,Water,13,test
+webcam_data,Water,14,test
+webcam_data,Water,15,test
+webcam_data,Water,16,test
+webcam_data,Water,17,test
+webcam_data,Water,18,test
+webcam_data,Water,19,test
+webcam_data,Water,2,train
+webcam_data,Water,3,train
+webcam_data,Water,4,train
+webcam_data,Water,5,train
+webcam_data,Water,6,train
+webcam_data,Water,7,train
+webcam_data,Water,8,validation
+webcam_data,Water,9,validation
+webcam_data,We,0,train
+webcam_data,We,1,train
+webcam_data,We,10,test
+webcam_data,We,11,test
+webcam_data,We,12,test
+webcam_data,We,13,test
+webcam_data,We,14,test
+webcam_data,We,15,test
+webcam_data,We,16,test
+webcam_data,We,17,test
+webcam_data,We,18,test
+webcam_data,We,19,test
+webcam_data,We,2,train
+webcam_data,We,3,train
+webcam_data,We,4,train
+webcam_data,We,5,train
+webcam_data,We,6,train
+webcam_data,We,7,train
+webcam_data,We,8,validation
+webcam_data,We,9,validation
+webcam_data,Well done,0,train
+webcam_data,Well done,1,train
+webcam_data,Well done,10,test
+webcam_data,Well done,11,test
+webcam_data,Well done,12,test
+webcam_data,Well done,13,test
+webcam_data,Well done,14,test
+webcam_data,Well done,15,test
+webcam_data,Well done,16,test
+webcam_data,Well done,17,test
+webcam_data,Well done,18,test
+webcam_data,Well done,19,test
+webcam_data,Well done,2,train
+webcam_data,Well done,3,train
+webcam_data,Well done,4,train
+webcam_data,Well done,5,train
+webcam_data,Well done,6,train
+webcam_data,Well done,7,train
+webcam_data,Well done,8,validation
+webcam_data,Well done,9,validation

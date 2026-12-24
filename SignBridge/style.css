@@ -1,0 +1,36 @@
+header[data-testid=stHeader]{background:transparent;height:0}
+.block-container{max-width:1260px;padding:2rem 4vw 4rem}
+.brand,.row,.stage{display:flex;align-items:center}
+.brand{font-size:1.7rem;font-weight:750;letter-spacing:-1px;gap:12px;margin-bottom:6px}
+.mark{display:grid;place-items:center;background:#20c9b5;color:#0b1220;font: bold 40px/1 Arial;border-radius:13px;width:45px;height:45px}
+small{font-size:11px;letter-spacing:2px;color:#b7c7df;font-weight:650}
+.brand small{margin-left:auto}
+.stButton button,[data-testid=stBaseButton-segmented_control],[data-testid=stBaseButton-segmented_controlActive]{min-height:45px;transition:transform .18s ease}
+button:hover{transform:translateY(-1px)}
+button:active{transform:scale(.98)}
+.stButton button[kind=primary]:enabled{color:#091421;font-weight:750}
+.stButton button[kind=primary]:disabled{color:#adc0d9;background:#172235;opacity:1}
+.readout{border:1px solid #293b54;border-radius:22px}
+.stage span,.row{font-size:15px;color:#b7c7df}
+.readout{padding:28px 30px 14px;background:#172235}
+.row{justify-content:space-between;margin:12px 0 8px}
+.row:first-child{margin:0}
+.row b{color:#f5f7fa;font-variant-numeric:tabular-nums}
+.readout{container-type:inline-size}
+.word{font-size:clamp(29px,16cqw,70px);overflow-wrap:anywhere;text-wrap:balance;font-weight:750;letter-spacing:-1px;line-height:1.12;margin:32px 0 40px}
+.track{height:8px;background:#304059;border-radius:9px;margin-bottom:19px;overflow:hidden}
+.track div{height:100%;background:#5271ff;animation:fill .4s ease;transform-origin:left;transition:width .3s ease}
+.track:nth-of-type(4) div{background:#20c9b5}
+.pulse{animation:pulse 1.6s infinite}
+@keyframes fill{from{transform:scaleX(.2)}}
+@keyframes pulse{50%{opacity:.72}}
+@media(max-width:700px){
+.block-container{padding:1.3rem 14px 3rem}
+.brand small{font-size:9px;letter-spacing:1px;max-width:105px}
+[data-testid=stButtonGroup] button{padding:6px}
+[data-testid=stButtonGroup] p{font-size:12px}
+.readout{padding:20px}
+.stage{min-height:170px}
+.word{margin:18px 0}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;transform:none!important}}
